@@ -1,0 +1,148 @@
+0	%m	-1	-1	0	%m	0	0
+0	%peri_row	-1	-1	0	%peri_row	0	0
+0	%peri_col	-1	-1	0	%peri_col	0	0
+0	%matrix_dim	-1	-1	0	%matrix_dim	0	0
+0	%offset	-1	-1	0	%offset	0	0
+2	%call	entry	0	1	%call	1	1
+2	%call1	entry	1	1	%call1	1	1
+2	%call2	entry	2	1	%call2	1	1
+2	%call3	entry	3	1	%call3	1	1
+2	%add	entry	4	%call1	%call1	1	1
+2	%add5	entry	5	%call	%call	1	1
+2	%mul6	entry	6	%offset	%offset	0	0
+2	%add7	entry	7	%add5 %mul6	%call %offset	0 1	0
+2	%add8	entry	8	%call3 %offset	%call3 %offset	0 1	0
+2	%mul9	entry	9	%add8 %matrix_dim	%call3 %matrix_dim %offset	0 1	0
+2	%add10	entry	10	%add7 %call2	%call %call2 %offset	0 1	0
+2	%add11	entry	11	%add10 %mul9	%call %call2 %call3 %matrix_dim %offset	0 1	0
+2	%arrayidx	entry	12	%add11 %m	%call %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%0	entry	13	%arrayidx	%call %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%1	entry	14	%0	%call %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%mul12	entry	15	%call3	%call3	1	1
+2	%add13	entry	16	%call2 %mul12	%call2 %call3	1	1
+2	%arrayidx14	entry	17	%add13 %peri_row	%call2 %call3 %peri_row	0 1	0
+2	%2	entry	18	%arrayidx14	%call2 %call3 %peri_row	0 1	0
+2	%add4	entry	20	%add %mul6	%call1 %offset	0 1	0
+2	%add15	entry	21	%add4 %call3	%call1 %call3 %offset	0 1	0
+2	%mul16	entry	22	%add15 %matrix_dim	%call1 %call3 %matrix_dim %offset	0 1	0
+2	%add17	entry	23	%call2 %offset	%call2 %offset	0 1	0
+2	%add18	entry	24	%add17 %mul16	%call1 %call2 %call3 %matrix_dim %offset	0 1	0
+2	%arrayidx19	entry	25	%add18 %m	%call1 %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%3	entry	26	%arrayidx19	%call1 %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%4	entry	27	%3	%call1 %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%arrayidx22	entry	28	%add13 %peri_col	%call2 %call3 %peri_col	0 1	0
+2	%5	entry	29	%arrayidx22	%call2 %call3 %peri_col	0 1	0
+2	%arrayidx25	entry	32	%mul12 %peri_col	%call3 %peri_col	0 1	0
+2	%6	entry	33	%arrayidx25	%call3 %peri_col	0 1	0
+2	%arrayidx28	entry	34	%call2 %peri_row	%call2 %peri_row	0 1	0
+2	%7	entry	35	%arrayidx28	%call2 %peri_row	0 1	0
+2	%8	entry	36	%6 %7	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.1	entry	37	%mul12	%call3	1	1
+2	%arrayidx25.1	entry	38	%add24.1 %peri_col	%call3 %peri_col	0 1	0
+2	%9	entry	39	%arrayidx25.1	%call3 %peri_col	0 1	0
+2	%add27.1	entry	40	%call2	%call2	1	1
+2	%arrayidx28.1	entry	41	%add27.1 %peri_row	%call2 %peri_row	0 1	0
+2	%10	entry	42	%arrayidx28.1	%call2 %peri_row	0 1	0
+2	%11	entry	43	%10 %8 %9	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.2	entry	44	%mul12	%call3	1	1
+2	%arrayidx25.2	entry	45	%add24.2 %peri_col	%call3 %peri_col	0 1	0
+2	%12	entry	46	%arrayidx25.2	%call3 %peri_col	0 1	0
+2	%add27.2	entry	47	%call2	%call2	1	1
+2	%arrayidx28.2	entry	48	%add27.2 %peri_row	%call2 %peri_row	0 1	0
+2	%13	entry	49	%arrayidx28.2	%call2 %peri_row	0 1	0
+2	%14	entry	50	%11 %12 %13	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.3	entry	51	%mul12	%call3	1	1
+2	%arrayidx25.3	entry	52	%add24.3 %peri_col	%call3 %peri_col	0 1	0
+2	%15	entry	53	%arrayidx25.3	%call3 %peri_col	0 1	0
+2	%add27.3	entry	54	%call2	%call2	1	1
+2	%arrayidx28.3	entry	55	%add27.3 %peri_row	%call2 %peri_row	0 1	0
+2	%16	entry	56	%arrayidx28.3	%call2 %peri_row	0 1	0
+2	%17	entry	57	%14 %15 %16	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.4	entry	58	%mul12	%call3	1	1
+2	%arrayidx25.4	entry	59	%add24.4 %peri_col	%call3 %peri_col	0 1	0
+2	%18	entry	60	%arrayidx25.4	%call3 %peri_col	0 1	0
+2	%add27.4	entry	61	%call2	%call2	1	1
+2	%arrayidx28.4	entry	62	%add27.4 %peri_row	%call2 %peri_row	0 1	0
+2	%19	entry	63	%arrayidx28.4	%call2 %peri_row	0 1	0
+2	%20	entry	64	%17 %18 %19	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.5	entry	65	%mul12	%call3	1	1
+2	%arrayidx25.5	entry	66	%add24.5 %peri_col	%call3 %peri_col	0 1	0
+2	%21	entry	67	%arrayidx25.5	%call3 %peri_col	0 1	0
+2	%add27.5	entry	68	%call2	%call2	1	1
+2	%arrayidx28.5	entry	69	%add27.5 %peri_row	%call2 %peri_row	0 1	0
+2	%22	entry	70	%arrayidx28.5	%call2 %peri_row	0 1	0
+2	%23	entry	71	%20 %21 %22	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.6	entry	72	%mul12	%call3	1	1
+2	%arrayidx25.6	entry	73	%add24.6 %peri_col	%call3 %peri_col	0 1	0
+2	%24	entry	74	%arrayidx25.6	%call3 %peri_col	0 1	0
+2	%add27.6	entry	75	%call2	%call2	1	1
+2	%arrayidx28.6	entry	76	%add27.6 %peri_row	%call2 %peri_row	0 1	0
+2	%25	entry	77	%arrayidx28.6	%call2 %peri_row	0 1	0
+2	%26	entry	78	%23 %24 %25	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.7	entry	79	%mul12	%call3	1	1
+2	%arrayidx25.7	entry	80	%add24.7 %peri_col	%call3 %peri_col	0 1	0
+2	%27	entry	81	%arrayidx25.7	%call3 %peri_col	0 1	0
+2	%add27.7	entry	82	%call2	%call2	1	1
+2	%arrayidx28.7	entry	83	%add27.7 %peri_row	%call2 %peri_row	0 1	0
+2	%28	entry	84	%arrayidx28.7	%call2 %peri_row	0 1	0
+2	%29	entry	85	%26 %27 %28	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.8	entry	86	%mul12	%call3	1	1
+2	%arrayidx25.8	entry	87	%add24.8 %peri_col	%call3 %peri_col	0 1	0
+2	%30	entry	88	%arrayidx25.8	%call3 %peri_col	0 1	0
+2	%add27.8	entry	89	%call2	%call2	1	1
+2	%arrayidx28.8	entry	90	%add27.8 %peri_row	%call2 %peri_row	0 1	0
+2	%31	entry	91	%arrayidx28.8	%call2 %peri_row	0 1	0
+2	%32	entry	92	%29 %30 %31	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.9	entry	93	%mul12	%call3	1	1
+2	%arrayidx25.9	entry	94	%add24.9 %peri_col	%call3 %peri_col	0 1	0
+2	%33	entry	95	%arrayidx25.9	%call3 %peri_col	0 1	0
+2	%add27.9	entry	96	%call2	%call2	1	1
+2	%arrayidx28.9	entry	97	%add27.9 %peri_row	%call2 %peri_row	0 1	0
+2	%34	entry	98	%arrayidx28.9	%call2 %peri_row	0 1	0
+2	%35	entry	99	%32 %33 %34	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.10	entry	100	%mul12	%call3	1	1
+2	%arrayidx25.10	entry	101	%add24.10 %peri_col	%call3 %peri_col	0 1	0
+2	%36	entry	102	%arrayidx25.10	%call3 %peri_col	0 1	0
+2	%add27.10	entry	103	%call2	%call2	1	1
+2	%arrayidx28.10	entry	104	%add27.10 %peri_row	%call2 %peri_row	0 1	0
+2	%37	entry	105	%arrayidx28.10	%call2 %peri_row	0 1	0
+2	%38	entry	106	%35 %36 %37	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.11	entry	107	%mul12	%call3	1	1
+2	%arrayidx25.11	entry	108	%add24.11 %peri_col	%call3 %peri_col	0 1	0
+2	%39	entry	109	%arrayidx25.11	%call3 %peri_col	0 1	0
+2	%add27.11	entry	110	%call2	%call2	1	1
+2	%arrayidx28.11	entry	111	%add27.11 %peri_row	%call2 %peri_row	0 1	0
+2	%40	entry	112	%arrayidx28.11	%call2 %peri_row	0 1	0
+2	%41	entry	113	%38 %39 %40	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.12	entry	114	%mul12	%call3	1	1
+2	%arrayidx25.12	entry	115	%add24.12 %peri_col	%call3 %peri_col	0 1	0
+2	%42	entry	116	%arrayidx25.12	%call3 %peri_col	0 1	0
+2	%add27.12	entry	117	%call2	%call2	1	1
+2	%arrayidx28.12	entry	118	%add27.12 %peri_row	%call2 %peri_row	0 1	0
+2	%43	entry	119	%arrayidx28.12	%call2 %peri_row	0 1	0
+2	%44	entry	120	%41 %42 %43	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.13	entry	121	%mul12	%call3	1	1
+2	%arrayidx25.13	entry	122	%add24.13 %peri_col	%call3 %peri_col	0 1	0
+2	%45	entry	123	%arrayidx25.13	%call3 %peri_col	0 1	0
+2	%add27.13	entry	124	%call2	%call2	1	1
+2	%arrayidx28.13	entry	125	%add27.13 %peri_row	%call2 %peri_row	0 1	0
+2	%46	entry	126	%arrayidx28.13	%call2 %peri_row	0 1	0
+2	%47	entry	127	%44 %45 %46	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.14	entry	128	%mul12	%call3	1	1
+2	%arrayidx25.14	entry	129	%add24.14 %peri_col	%call3 %peri_col	0 1	0
+2	%48	entry	130	%arrayidx25.14	%call3 %peri_col	0 1	0
+2	%add27.14	entry	131	%call2	%call2	1	1
+2	%arrayidx28.14	entry	132	%add27.14 %peri_row	%call2 %peri_row	0 1	0
+2	%49	entry	133	%arrayidx28.14	%call2 %peri_row	0 1	0
+2	%50	entry	134	%47 %48 %49	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add24.15	entry	135	%mul12	%call3	1	1
+2	%arrayidx25.15	entry	136	%add24.15 %peri_col	%call3 %peri_col	0 1	0
+2	%51	entry	137	%arrayidx25.15	%call3 %peri_col	0 1	0
+2	%add27.15	entry	138	%call2	%call2	1	1
+2	%arrayidx28.15	entry	139	%add27.15 %peri_row	%call2 %peri_row	0 1	0
+2	%52	entry	140	%arrayidx28.15	%call2 %peri_row	0 1	0
+2	%53	entry	141	%50 %51 %52	%call2 %call3 %peri_col %peri_row	0 1	0
+2	%add33	entry	142	%add10 %mul16	%call %call1 %call2 %call3 %matrix_dim %offset	0 1	0
+2	%arrayidx34	entry	143	%add33 %m	%call %call1 %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%54	entry	144	%arrayidx34	%call %call1 %call2 %call3 %m %matrix_dim %offset	0 1	0
+2	%sub	entry	145	%53 %54	%call %call1 %call2 %call3 %m %matrix_dim %offset %peri_col %peri_row	0 1	0

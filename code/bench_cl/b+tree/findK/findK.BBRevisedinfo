@@ -1,0 +1,88 @@
+entry
+	2	-1	icmp	i64
+	4	3	load	i64	1	ns
+	5	4	trunc	i32
+	7	6	load	i32	1	ns
+	9	8	load	i32	1	ns
+for.body.lr.ph
+	11	0	icmp	i32
+	13	0	add	i32
+for.body.preheader
+for.body.us.preheader
+for.body.us
+	21	17 18	icmp	i32
+		1
+			4
+land.lhs.true.us
+	24	23	load	i32	1	ns
+	25	17 24	icmp	i32
+		1
+			4
+if.then.us
+	27	12	load	i64	1	ns
+	28	27	trunc	i32
+	30	29	load	i32	1	ns
+	31	30	sext	i64
+	32	31	icmp	i64
+		1
+			4
+if.then23.us
+	34	12 31	store	i64	1	ns
+		1
+			4
+if.end31.us
+	36	-1	call	barrier	i32
+	37	12	load	i64	1	ns
+	38	3 37	store	i64	1	ns
+	39	-1	call	barrier	i32
+	40	20	add	i32
+	41	40	sext	i64
+	42	41	icmp	i64
+	43	3	load	i64	1	ns
+	44	43	trunc	i32
+	46	45	load	i32	1	ns
+	47	8	load	i32	1	ns
+		1
+			4
+for.body
+	53	49 50	icmp	i32
+		1
+			4
+land.lhs.true
+	56	55	load	i32	1	ns
+	57	49 56	icmp	i32
+		1
+			4
+if.then
+	59	12	load	i64	1	ns
+	60	59	trunc	i32
+	62	61	load	i32	1	ns
+	63	62	sext	i64
+	64	63	icmp	i64
+		1
+			4
+if.then23
+	66	12 63	store	i64	1	ns
+		1
+			4
+if.end31
+	68	-1	call	barrier	i32
+	69	-1	call	barrier	i32
+	70	52	add	i32
+	71	70	sext	i64
+	72	71	icmp	i64
+	73	3	load	i64	1	ns
+	74	73	trunc	i32
+	76	75	load	i32	1	ns
+	77	8	load	i32	1	ns
+		1
+			4
+for.end.loopexit
+for.end.loopexit112
+for.end
+	84	82 83	icmp	i32
+if.then46
+	88	87	load	i32	1	ns
+	90	89	load	i32	1	ns
+	91	86 90	store	i32	1	ns
+if.end55

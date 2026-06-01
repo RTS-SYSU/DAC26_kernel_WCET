@@ -1,0 +1,12 @@
+0	%g_graph_mask	-1	-1	0
+0	%g_updating_graph_mask	-1	-1	0
+0	%g_graph_visited	-1	-1	0
+0	%g_over	-1	-1	0
+0	%no_of_nodes	-1	-1	0
+2	%call	entry	0	1
+2	%cmp	entry	1	%call %no_of_nodes
+2	%arrayidx	land.lhs.true	3	%call %g_updating_graph_mask
+2	%0	land.lhs.true	4	%arrayidx
+2	%tobool.not	land.lhs.true	5	%0
+2	%arrayidx2	if.then	7	%call %g_graph_visited
+2	%arrayidx1	if.then	8	%call %g_graph_mask

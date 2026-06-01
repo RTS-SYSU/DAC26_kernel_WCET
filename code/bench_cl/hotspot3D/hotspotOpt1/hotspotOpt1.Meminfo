@@ -1,0 +1,26 @@
+entry
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	store	ns
+for.body.preheader
+for.cond.cleanup.loopexit
+for.cond.cleanup
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	store	ns
+for.body
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	store	ns

@@ -1,0 +1,19 @@
+entry
+land.lhs.true
+	load	ns
+if.then
+	store	ns
+	load	ns
+for.body.lr.ph
+	load	ns
+for.body
+	load	ns
+	load	ns
+if.then11
+	load	ns
+	store	ns
+	store	ns
+	load	ns
+	load	ns
+if.end
+if.end16

@@ -1,0 +1,9 @@
+entry
+land.lhs.true
+	load	ns
+if.then
+	store	ns
+	store	ns
+	store	ns
+	store	ns
+if.end

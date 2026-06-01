@@ -1,0 +1,143 @@
+entry
+	3	-1	shl	int	vec1
+	4	3	mul	int	vec1
+	5	0 4	sub	int	vec1
+	6	1 5	mul	int	vec1
+	7	6	sub	int	vec1
+	8	0 7	add	int	vec1
+	9	2 7	add	int	vec1
+	10	7	cmp	int	vec1
+	11	7	sub	int	vec1
+	13	8	cmp	int	vec1
+	14	0	add	int	vec1
+	15	8	sub	int	vec1
+	17	14 16	add	int	vec1
+	18	2	add	int	vec1
+	19	2	add	int	vec1
+	20	12 18	cmp	int	vec1
+	22	17 19	cmp	int	vec1
+	24	9	cmp	int	vec1
+	25	9	cmp	int	vec1
+	26	24 25	and	int	vec1
+if.then
+	30	29	load	i32	1	ns
+	31	28 30	store	i32	3	ns
+if.end
+	34	-1	cmp	int	vec1
+for.body.lr.ph
+	36	0	add	int	vec1
+	37	2 17	cmp	int	vec1
+	38	2 12	cmp	int	vec1
+	39	37 38	or	int	vec1
+	45	-1	add	int	vec1
+for.body.us.preheader
+for.body.us
+	49	48	add	int	vec1
+	51	45 48	cmp	int	vec1
+		1
+			2
+if.end82.us
+	54	49	cmp	int	vec1
+		1
+			2
+for.body.lr.ph.split
+	56	2	cmp	int	vec1
+for.body.preheader
+for.body.us173.preheader
+for.body.us173
+	61	60	add	int	vec1
+	62	60	cmp	int	vec1
+	63	36 60	sub	int	vec1
+	64	63	cmp	int	vec1
+	65	62 64	or	int	vec1
+		1
+			2
+if.then46.us178
+	67	40	load	i32	3	ns
+	68	41	load	i32	3	ns
+	69	42	load	i32	3	ns
+	70	67 68	cmp	int	vec1
+	72	69 71	cmp	int	vec1
+	74	60	add	int	vec1
+	75	74	mul	int	vec1
+	76	9 75	add	int	vec1
+	78	77	load	i32	1	ns
+	79	73 78	add	int	vec1
+	80	43 79	store	i32	3	ns
+	81	60	cmp	int	vec1
+		1
+			2
+if.then69.us190
+	83	44	load	i32	1	ns
+	85	84	store	i32	1	ns
+		1
+			2
+if.end73.us192
+	89	45 60	cmp	int	vec1
+	90	87	cmp	int	vec1
+		1
+			2
+if.end77.us196
+		1
+			2
+if.then79.us197
+	93	43	load	i32	3	ns
+	94	41 93	store	i32	3	ns
+		1
+			2
+if.end82.us198
+	97	61	cmp	int	vec1
+		1
+			2
+for.body
+	100	99	add	int	vec1
+	101	2 99	cmp	int	vec1
+	102	36 99	sub	int	vec1
+	103	2 102	cmp	int	vec1
+	104	101 103	or	int	vec1
+		1
+			2
+if.then46
+	106	40	load	i32	3	ns
+	107	41	load	i32	3	ns
+	108	42	load	i32	3	ns
+	109	106 107	cmp	int	vec1
+	111	108 110	cmp	int	vec1
+	113	99	add	int	vec1
+	114	113	mul	int	vec1
+	115	9 114	add	int	vec1
+	117	116	load	i32	1	ns
+	118	112 117	add	int	vec1
+	119	43 118	store	i32	3	ns
+		1
+			2
+if.end73
+	123	45 99	cmp	int	vec1
+	124	121	cmp	int	vec1
+		1
+			2
+if.then76.loopexit
+if.then76.loopexit230
+if.then76
+if.end77
+		1
+			2
+if.then79
+	131	43	load	i32	3	ns
+	132	41 131	store	i32	3	ns
+		1
+			2
+if.end82
+	135	100	cmp	int	vec1
+		1
+			2
+cleanup.loopexit
+cleanup.loopexit231
+cleanup
+	140	139	cmp	int	vec1
+cleanup.if.then84_crit_edge
+if.then84
+	146	144	load	i32	3	ns
+	147	145 146	store	i32	1	ns
+if.end87.loopexit
+if.end87

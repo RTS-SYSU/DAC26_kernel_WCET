@@ -1,0 +1,97 @@
+entry
+	0	-1	call	get_global_id(i32)
+	1	-1	call	get_global_id(i32)
+	2	1	mul	i32
+	3	0 2	add	i32
+	4	-1	mul	i32
+	5	0	icmp	i32
+	6	5	sext	i32
+	7	3 6	add	i32
+	8	-1	add	i32
+	9	0 8	icmp	i32
+	10	9	zext	i32
+	11	3 10	add	i32
+	12	1	icmp	i32
+	13	12	select	i32
+	14	3 13	sub	i32
+	15	-1	add	i32
+	16	1 15	icmp	i32
+	17	16	select	i32
+	18	3 17	add	i32
+	20	19	load	float	1
+	21	3 4	add	i32
+	23	22	load	float	1
+	25	24	load	float	1
+	26	25	fmul	float
+	27	20 26	call	llvm.fmuladd.f32(float, float, float)
+	29	28	load	float	1
+	30	27 29	call	llvm.fmuladd.f32(float, float, float)
+	32	31	load	float	1
+	33	30 32	call	llvm.fmuladd.f32(float, float, float)
+	35	34	load	float	1
+	36	33 35	call	llvm.fmuladd.f32(float, float, float)
+	37	20 36	call	llvm.fmuladd.f32(float, float, float)
+	38	23 37	call	llvm.fmuladd.f32(float, float, float)
+	40	39	load	float	1
+	41	38 40	call	llvm.fmuladd.f32(float, float, float)
+	42	41	call	llvm.fmuladd.f32(float, float, float)
+	44	42 43	store	float	1
+	45	4 18	add	i32
+	46	4 14	add	i32
+	47	4 11	add	i32
+	48	4 7	add	i32
+	49	-1	add	i32
+	50	49	icmp	i32
+for.body.preheader
+	52	49	mul	i32
+	53	1 52	add	i32
+	54	53	mul	i32
+	55	0 54	add	i32
+	56	0 17	add	i32
+	57	54 56	add	i32
+	58	10 55	add	i32
+for.cond.cleanup.loopexit
+	60	13 55	sub	i32
+	61	6 55	add	i32
+for.cond.cleanup
+	71	70	load	float	1
+	72	71	fmul	float
+	73	65 72	call	llvm.fmuladd.f32(float, float, float)
+	75	74	load	float	1
+	76	73 75	call	llvm.fmuladd.f32(float, float, float)
+	78	77	load	float	1
+	79	76 78	call	llvm.fmuladd.f32(float, float, float)
+	81	80	load	float	1
+	82	79 81	call	llvm.fmuladd.f32(float, float, float)
+	83	64 82	call	llvm.fmuladd.f32(float, float, float)
+	84	65 83	call	llvm.fmuladd.f32(float, float, float)
+	86	85	load	float	1
+	87	84 86	call	llvm.fmuladd.f32(float, float, float)
+	88	87	call	llvm.fmuladd.f32(float, float, float)
+	90	88 89	store	float	1
+for.body
+	100	4 99	add	i32
+	102	101	load	float	1
+	104	103	load	float	1
+	105	104	fmul	float
+	106	97 105	call	llvm.fmuladd.f32(float, float, float)
+	108	107	load	float	1
+	109	106 108	call	llvm.fmuladd.f32(float, float, float)
+	111	110	load	float	1
+	112	109 111	call	llvm.fmuladd.f32(float, float, float)
+	114	113	load	float	1
+	115	112 114	call	llvm.fmuladd.f32(float, float, float)
+	116	98 115	call	llvm.fmuladd.f32(float, float, float)
+	117	102 116	call	llvm.fmuladd.f32(float, float, float)
+	119	118	load	float	1
+	120	117 119	call	llvm.fmuladd.f32(float, float, float)
+	121	120	call	llvm.fmuladd.f32(float, float, float)
+	123	121 122	store	float	1
+	124	96	add	i32
+	125	4 95	add	i32
+	126	4 94	add	i32
+	127	4 93	add	i32
+	128	4 92	add	i32
+	129	49 124	icmp	i32
+		1
+			(-3 + %nz)

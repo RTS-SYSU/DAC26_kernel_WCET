@@ -1,0 +1,25 @@
+entry
+	1	0	cmp	int	vec1
+if.end
+	4	3	load	float	1	ns
+	6	5	load	float	1	ns
+	7	-1	shl	int	vec1
+	9	8	load	float	1	ns
+	10	-1	mul	int	vec1
+	12	11	load	float	1	ns
+	13	-1	shl	int	vec1
+	15	14	load	float	1	ns
+	16	4 6	fdiv	float	vec1
+	17	4 9	fdiv	float	vec1
+	18	4 12	fdiv	float	vec1
+	19	17	fmul	float	vec1
+	22	4	fmul	float	vec1
+	24	23	fmul	float	vec1
+	25	24	fmul	float	vec1
+	26	4 25	fdiv	float	vec1
+	29	28	load	float	1	ns
+	32	27 31	fadd	float	vec1
+	33	30 32	fmul	float	vec1
+	34	33	fdiv	float	vec1
+	36	34 35	store	float	1	ns
+cleanup

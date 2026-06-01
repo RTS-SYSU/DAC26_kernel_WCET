@@ -1,0 +1,5 @@
+entry
+	1	0	cmp	int	vec1
+if.end
+	5	3 4	store	i8	1	ns
+cleanup

@@ -1,0 +1,23 @@
+#!/bin/bash
+
+while IFS=$'\t', read -r global local actualTime;
+do
+	#echo "$global:$local:$actualTime"
+	echo -n > backprop_kernel_bpnn_adjust_weights_ocl.Programinfo
+	echo -e "$global\t$local" >> backprop_kernel_bpnn_adjust_weights_ocl.Programinfo
+	echo -e "\t17" >> backprop_kernel_bpnn_adjust_weights_ocl.Programinfo
+	echo -e "\t\t0" >> backprop_kernel_bpnn_adjust_weights_ocl.Programinfo
+
+	../../timePredGPU/estimateTime backprop_kernel_bpnn_adjust_weights_ocl.Traceinfo ~/Program/aclBench/arithTime/build/bin/QuadroK620_CycleInfo.csv ~/Program/aclBench/memLatency/build/bin/backUp/mem_QuadroK620.csv backprop_kernel_bpnn_adjust_weights_ocl.Programinfo
+done < sampleRes_adjust.csve
+
+while IFS=$'\t', read -r global local actualTime;
+do
+	#echo "$global:$local:$actualTime"
+	echo -n > backprop_kernel_bpnn_layerforward_ocl.Programinfo
+	echo -e "$global\t$local" >> backprop_kernel_bpnn_layerforward_ocl.Programinfo
+	echo -e "\t15" >> backprop_kernel_bpnn_layerforward_ocl.Programinfo
+	echo -e "\t\t0" >> backprop_kernel_bpnn_layerforward_ocl.Programinfo
+
+	../../timePredGPU/estimateTime backprop_kernel_bpnn_layerforward_ocl.Traceinfo ~/Program/aclBench/arithTime/build/bin/QuadroK620_CycleInfo.csv ~/Program/aclBench/memLatency/build/bin/backUp/mem_QuadroK620.csv backprop_kernel_bpnn_layerforward_ocl.Programinfo
+done < filtered_sample_bpnn_layerforward_ocl.csve

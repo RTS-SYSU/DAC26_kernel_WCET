@@ -1,0 +1,15 @@
+0	%CDF	-1	-1	0	%CDF	0	0
+0	%lengthCDF	-1	-1	0	%lengthCDF	0	0
+0	%value	-1	-1	0	%value	0	0
+2	%cmp12	entry	0	%lengthCDF	%lengthCDF	0	0
+2	%x.013	for.body	3	%inc			1
+2	%arrayidx	for.body	4	%CDF %x.013	%CDF	0	0
+2	%0	for.body	5	%arrayidx	%CDF	0	0
+2	%cmp1	for.body	6	%0 %value	%CDF %value	0	0
+2	%inc	for.inc	8	%x.013			1
+2	%cmp	for.inc	9	%inc %lengthCDF	%lengthCDF	0	0
+2	%index.0.ph	for.end.loopexit	11	%x.013			1
+2	%index.0	for.end	13	%index.0.ph			1
+2	%cmp2	for.end	14	%index.0			1
+2	%sub	for.end	15	%lengthCDF	%lengthCDF	0	0
+2	%retval.0	for.end	16	%cmp2 %index.0 %sub	%lengthCDF	0	0

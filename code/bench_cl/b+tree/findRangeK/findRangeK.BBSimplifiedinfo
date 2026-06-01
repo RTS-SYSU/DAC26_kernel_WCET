@@ -1,0 +1,127 @@
+entry
+	2	-1	cmp	int	vec1
+	4	3	load	i64	1	ns
+	7	6	load	i32	1	ns
+	9	8	load	i32	1	ns
+for.body.lr.ph
+	13	0	cmp	int	vec1
+	16	0	add	int	vec1
+for.body.preheader
+for.body.us.preheader
+for.body.us
+	24	20 21	cmp	int	vec1
+		1
+			4
+land.lhs.true.us
+	27	26	load	i32	1	ns
+	28	20 27	cmp	int	vec1
+		1
+			4
+if.then.us
+	31	30	load	i32	1	ns
+	33	32	cmp	int	vec1
+		1
+			4
+if.then23.us
+	35	15 32	store	i64	1	ns
+		1
+			4
+if.end31.us
+	37	11	load	i64	1	ns
+	40	39	load	i32	1	ns
+	41	12	load	i32	1	ns
+	42	40 41	cmp	int	vec1
+		1
+			4
+land.lhs.true40.us
+	45	44	load	i32	1	ns
+	46	41 45	cmp	int	vec1
+		1
+			4
+if.then50.us
+	49	48	load	i32	1	ns
+	51	50	cmp	int	vec1
+		1
+			4
+if.then59.us
+	53	14 50	store	i64	1	ns
+		1
+			4
+if.end68.us
+	56	15	load	i64	1	ns
+	57	3 56	store	i64	1	ns
+	58	14	load	i64	1	ns
+	59	11 58	store	i64	1	ns
+	61	23	add	int	vec1
+	63	62	cmp	int	vec1
+	64	3	load	i64	1	ns
+	67	66	load	i32	1	ns
+	68	8	load	i32	1	ns
+		1
+			4
+for.body
+	74	70 71	cmp	int	vec1
+		1
+			4
+land.lhs.true
+	77	76	load	i32	1	ns
+	78	70 77	cmp	int	vec1
+		1
+			4
+if.then
+	81	80	load	i32	1	ns
+	83	82	cmp	int	vec1
+		1
+			4
+if.then23
+	85	15 82	store	i64	1	ns
+		1
+			4
+if.end31
+	87	11	load	i64	1	ns
+	90	89	load	i32	1	ns
+	91	12	load	i32	1	ns
+	92	90 91	cmp	int	vec1
+		1
+			4
+land.lhs.true40
+	95	94	load	i32	1	ns
+	96	91 95	cmp	int	vec1
+		1
+			4
+if.then50
+	99	98	load	i32	1	ns
+	101	100	cmp	int	vec1
+		1
+			4
+if.then59
+	103	14 100	store	i64	1	ns
+		1
+			4
+if.end68
+	107	73	add	int	vec1
+	109	108	cmp	int	vec1
+	110	3	load	i64	1	ns
+	113	112	load	i32	1	ns
+	114	8	load	i32	1	ns
+		1
+			4
+for.end.loopexit
+for.end.loopexit204
+for.end
+	121	119 120	cmp	int	vec1
+if.then85
+	125	124	load	i32	1	ns
+	126	123 125	store	i32	1	ns
+if.end92
+	130	129	load	i64	1	ns
+	133	132	load	i32	1	ns
+	135	134	load	i32	1	ns
+	136	133 135	cmp	int	vec1
+if.then101
+	139	138	load	i32	1	ns
+	141	140	load	i32	1	ns
+	142	139	add	int	vec1
+	143	141 142	sub	int	vec1
+	145	143 144	store	i32	1	ns
+if.end110

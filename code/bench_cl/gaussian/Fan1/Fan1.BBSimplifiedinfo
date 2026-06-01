@@ -1,0 +1,14 @@
+entry
+	1	-1	add	int	vec1
+	2	1	sub	int	vec1
+	3	0 2	cmp	int	vec1
+if.then
+	5	-1	add	int	vec1
+	6	0 5	add	int	vec1
+	7	6	mul	int	vec1
+	10	9	load	float	1	ns
+	11	-1	mul	int	vec1
+	14	13	load	float	1	ns
+	15	10 14	fdiv	float	vec1
+	18	15 17	store	float	1	ns
+if.end

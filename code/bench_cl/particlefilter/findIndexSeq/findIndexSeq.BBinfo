@@ -1,0 +1,18 @@
+entry
+	0	-1	icmp	i32
+for.body.preheader
+for.body
+	5	4	load	double	3
+	6	5	fcmp	i1
+		1
+			Unknown_for.body
+for.inc
+	8	3	add	i32
+	9	8	icmp	i32
+		1
+			Unknown_for.body
+for.end.loopexit
+for.end
+	14	13	icmp	i32
+	15	-1	add	i32
+	16	13 14 15	select	i32

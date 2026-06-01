@@ -1,0 +1,11 @@
+entry
+	1	0	icmp	i32
+land.lhs.true
+	4	3	load	i8	1	ns
+	5	4	icmp	i8
+if.then
+	9	8	store	i8	1	ns
+	10	7	store	i8	1	ns
+	11	-1	store	i8	1	ns
+	12	3	store	i8	1	ns
+if.end

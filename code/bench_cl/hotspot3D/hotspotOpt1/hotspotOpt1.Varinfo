@@ -1,0 +1,137 @@
+0	%p	-1	-1	0
+0	%tIn	-1	-1	0
+0	%tOut	-1	-1	0
+0	%sdc	-1	-1	0
+0	%nx	-1	-1	0
+0	%ny	-1	-1	0
+0	%nz	-1	-1	0
+0	%ce	-1	-1	0
+0	%cw	-1	-1	0
+0	%cn	-1	-1	0
+0	%cs	-1	-1	0
+0	%ct	-1	-1	0
+0	%cb	-1	-1	0
+0	%cc	-1	-1	0
+2	%call	entry	0	1
+2	%call1	entry	1	1
+2	%mul	entry	2	%call1 %nx
+2	%add	entry	3	%call %mul
+2	%mul2	entry	4	%nx %ny
+2	%not.cmp	entry	5	%call
+2	%sub	entry	6	%not.cmp
+2	%cond	entry	7	%add %sub
+2	%sub3	entry	8	%nx
+2	%not.cmp4	entry	9	%call %sub3
+2	%add7	entry	10	%not.cmp4
+2	%cond9	entry	11	%add %add7
+2	%cmp10	entry	12	%call1
+2	%sub13	entry	13	%cmp10 %nx
+2	%cond15	entry	14	%add %sub13
+2	%sub16	entry	15	%ny
+2	%cmp17	entry	16	%call1 %sub16
+2	%add20	entry	17	%cmp17 %nx
+2	%cond22	entry	18	%add %add20
+2	%arrayidx	entry	19	%add %tIn
+2	%0	entry	20	%arrayidx
+2	%add23	entry	21	%add %mul2
+2	%arrayidx24	entry	22	%add23 %tIn
+2	%1	entry	23	%arrayidx24
+2	%arrayidx26	entry	24	%cond %tIn
+2	%2	entry	25	%arrayidx26
+2	%mul27	entry	26	%2 %cw
+2	%3	entry	27	%0 %cc %mul27
+2	%arrayidx28	entry	28	%cond9 %tIn
+2	%4	entry	29	%arrayidx28
+2	%5	entry	30	%3 %4 %ce
+2	%arrayidx30	entry	31	%cond22 %tIn
+2	%6	entry	32	%arrayidx30
+2	%7	entry	33	%5 %6 %cs
+2	%arrayidx32	entry	34	%cond15 %tIn
+2	%8	entry	35	%arrayidx32
+2	%9	entry	36	%7 %8 %cn
+2	%10	entry	37	%0 %9 %cb
+2	%11	entry	38	%1 %10 %ct
+2	%arrayidx36	entry	39	%add %p
+2	%12	entry	40	%arrayidx36
+2	%13	entry	41	%11 %12 %sdc
+2	%14	entry	42	%13 %ct
+2	%arrayidx39	entry	43	%add %tOut
+2	%S.0197	entry	45	%cond22 %mul2
+2	%N.0198	entry	46	%cond15 %mul2
+2	%E.0199	entry	47	%cond9 %mul2
+2	%W.0200	entry	48	%cond %mul2
+2	%sub45	entry	49	%nz
+2	%cmp46201	entry	50	%sub45
+2	%15	for.body.preheader	52	%ny %sub45
+2	%16	for.body.preheader	53	%15 %call1
+2	%17	for.body.preheader	54	%16 %nx
+2	%18	for.body.preheader	55	%17 %call
+2	%19	for.body.preheader	56	%add20 %call
+2	%20	for.body.preheader	57	%17 %19
+2	%21	for.body.preheader	58	%18 %add7
+2	%22	for.cond.cleanup.loopexit	60	%18 %sub13
+2	%23	for.cond.cleanup.loopexit	61	%18 %sub
+2	%c.0.lcssa	for.cond.cleanup	63	%18 %add23
+2	%temp2.0.lcssa	for.cond.cleanup	64	%0 %temp3.0204
+2	%temp3.0.lcssa	for.cond.cleanup	65	%1 %37
+2	%S.0.lcssa	for.cond.cleanup	66	%20 %S.0197
+2	%N.0.lcssa	for.cond.cleanup	67	%22 %N.0198
+2	%E.0.lcssa	for.cond.cleanup	68	%21 %E.0199
+2	%W.0.lcssa	for.cond.cleanup	69	%23 %W.0200
+2	%arrayidx70	for.cond.cleanup	70	%W.0.lcssa %tIn
+2	%24	for.cond.cleanup	71	%arrayidx70
+2	%mul71	for.cond.cleanup	72	%24 %cw
+2	%25	for.cond.cleanup	73	%cc %mul71 %temp3.0.lcssa
+2	%arrayidx72	for.cond.cleanup	74	%E.0.lcssa %tIn
+2	%26	for.cond.cleanup	75	%arrayidx72
+2	%27	for.cond.cleanup	76	%25 %26 %ce
+2	%arrayidx74	for.cond.cleanup	77	%S.0.lcssa %tIn
+2	%28	for.cond.cleanup	78	%arrayidx74
+2	%29	for.cond.cleanup	79	%27 %28 %cs
+2	%arrayidx76	for.cond.cleanup	80	%N.0.lcssa %tIn
+2	%30	for.cond.cleanup	81	%arrayidx76
+2	%31	for.cond.cleanup	82	%29 %30 %cn
+2	%32	for.cond.cleanup	83	%31 %cb %temp2.0.lcssa
+2	%33	for.cond.cleanup	84	%32 %ct %temp3.0.lcssa
+2	%arrayidx80	for.cond.cleanup	85	%c.0.lcssa %p
+2	%34	for.cond.cleanup	86	%arrayidx80
+2	%35	for.cond.cleanup	87	%33 %34 %sdc
+2	%36	for.cond.cleanup	88	%35 %ct
+2	%arrayidx83	for.cond.cleanup	89	%c.0.lcssa %tOut
+2	%W.0209	for.body	92	%W.0 %W.0200
+2	%E.0208	for.body	93	%E.0 %E.0199
+2	%N.0207	for.body	94	%N.0 %N.0198
+2	%S.0206	for.body	95	%S.0 %S.0197
+2	%k.0205	for.body	96	%inc
+2	%temp3.0204	for.body	97	%1 %37
+2	%temp2.0203	for.body	98	%0 %temp3.0204
+2	%c.0202	for.body	99	%add23 %add47
+2	%add47	for.body	100	%c.0202 %mul2
+2	%arrayidx48	for.body	101	%add47 %tIn
+2	%37	for.body	102	%arrayidx48
+2	%arrayidx50	for.body	103	%W.0209 %tIn
+2	%38	for.body	104	%arrayidx50
+2	%mul51	for.body	105	%38 %cw
+2	%39	for.body	106	%cc %mul51 %temp3.0204
+2	%arrayidx52	for.body	107	%E.0208 %tIn
+2	%40	for.body	108	%arrayidx52
+2	%41	for.body	109	%39 %40 %ce
+2	%arrayidx54	for.body	110	%S.0206 %tIn
+2	%42	for.body	111	%arrayidx54
+2	%43	for.body	112	%41 %42 %cs
+2	%arrayidx56	for.body	113	%N.0207 %tIn
+2	%44	for.body	114	%arrayidx56
+2	%45	for.body	115	%43 %44 %cn
+2	%46	for.body	116	%45 %cb %temp2.0203
+2	%47	for.body	117	%37 %46 %ct
+2	%arrayidx60	for.body	118	%c.0202 %p
+2	%48	for.body	119	%arrayidx60
+2	%49	for.body	120	%47 %48 %sdc
+2	%50	for.body	121	%49 %ct
+2	%arrayidx63	for.body	122	%c.0202 %tOut
+2	%inc	for.body	124	%k.0205
+2	%S.0	for.body	125	%S.0206 %mul2
+2	%N.0	for.body	126	%N.0207 %mul2
+2	%E.0	for.body	127	%E.0208 %mul2
+2	%W.0	for.body	128	%W.0209 %mul2
+2	%exitcond	for.body	129	%inc %sub45

@@ -1,0 +1,17 @@
+entry
+	0	-1	cmp	int	vec1
+for.body.preheader
+for.body
+	5	4	load	double	3	ns
+	6	5	cmp	int	vec1
+		1
+			8192
+for.inc
+	8	3	add	int	vec1
+	9	8	cmp	int	vec1
+		1
+			8192
+for.end.loopexit
+for.end
+	14	13	cmp	int	vec1
+	15	-1	add	int	vec1

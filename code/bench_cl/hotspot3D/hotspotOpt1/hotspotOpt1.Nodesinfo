@@ -1,0 +1,3 @@
+entry	for.cond.cleanup
+entry	for.body	for.body.preheader	for.cond.cleanup	for.cond.cleanup.loopexit	
+entry	for.body	for.body.preheader	for.cond.cleanup	for.cond.cleanup.loopexit	

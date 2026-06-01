@@ -1,0 +1,19 @@
+entry
+if.end
+	load	ns
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+cleanup

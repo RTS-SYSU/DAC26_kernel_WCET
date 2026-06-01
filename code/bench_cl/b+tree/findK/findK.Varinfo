@@ -1,0 +1,75 @@
+0	%height	-1	-1	0
+0	%knodesD	-1	-1	0
+0	%knodes_elem	-1	-1	0
+0	%recordsD	-1	-1	0
+0	%currKnodeD	-1	-1	0
+0	%offsetD	-1	-1	0
+0	%keysD	-1	-1	0
+0	%ansD	-1	-1	0
+2	%call	entry	0	1
+2	%call1	entry	1	1
+2	%cmp87	entry	2	%height
+2	%arrayidx	entry	3	%call1 %currKnodeD
+2	%0	entry	4	%arrayidx
+2	%idxprom88	entry	5	%0
+2	%arrayidx489	entry	6	%call %idxprom88 %knodesD
+2	%1	entry	7	%arrayidx489
+2	%arrayidx5	entry	8	%call1 %keysD
+2	%2	entry	9	%arrayidx5
+2	%cmp32	for.body.lr.ph	11	%call
+2	%arrayidx35	for.body.lr.ph	12	%call1 %offsetD
+2	%add	for.body.lr.ph	13	%call
+2	%3	for.body.us	17	%11 %2
+2	%4	for.body.us	18	%1 %10
+2	%idxprom91.us	for.body.us	19	%idxprom.us %idxprom88
+2	%i.090.us	for.body.us	20	%inc.us
+2	%cmp6.us	for.body.us	21	%3 %4
+2	%arrayidx12.us	land.lhs.true.us	23	%add %idxprom91.us %knodesD
+2	%5	land.lhs.true.us	24	%arrayidx12.us
+2	%cmp14.us	land.lhs.true.us	25	%3 %5
+2	%6	if.then.us	27	%arrayidx35
+2	%idxprom17.us	if.then.us	28	%6
+2	%arrayidx19.us	if.then.us	29	%idxprom17.us %knodesD
+2	%7	if.then.us	30	%arrayidx19.us
+2	%conv20.us	if.then.us	31	%7
+2	%cmp21.us	if.then.us	32	%conv20.us %knodes_elem
+2	%8	if.end31.us	37	%arrayidx35
+2	%inc.us	if.end31.us	40	%i.090.us
+2	%conv.us	if.end31.us	41	%inc.us
+2	%cmp.us	if.end31.us	42	%conv.us %height
+2	%9	if.end31.us	43	%arrayidx
+2	%idxprom.us	if.end31.us	44	%9
+2	%arrayidx4.us	if.end31.us	45	%idxprom.us %knodesD
+2	%10	if.end31.us	46	%arrayidx4.us
+2	%11	if.end31.us	47	%arrayidx5
+2	%12	for.body	49	%19 %2
+2	%13	for.body	50	%1 %18
+2	%idxprom91	for.body	51	%idxprom %idxprom88
+2	%i.090	for.body	52	%inc
+2	%cmp6	for.body	53	%12 %13
+2	%arrayidx12	land.lhs.true	55	%add %idxprom91 %knodesD
+2	%14	land.lhs.true	56	%arrayidx12
+2	%cmp14	land.lhs.true	57	%12 %14
+2	%15	if.then	59	%arrayidx35
+2	%idxprom17	if.then	60	%15
+2	%arrayidx19	if.then	61	%call %idxprom17 %knodesD
+2	%16	if.then	62	%arrayidx19
+2	%conv20	if.then	63	%16
+2	%cmp21	if.then	64	%conv20 %knodes_elem
+2	%inc	if.end31	70	%i.090
+2	%conv	if.end31	71	%inc
+2	%cmp	if.end31	72	%conv %height
+2	%17	if.end31	73	%arrayidx
+2	%idxprom	if.end31	74	%17
+2	%arrayidx4	if.end31	75	%call %idxprom %knodesD
+2	%18	if.end31	76	%arrayidx4
+2	%19	if.end31	77	%arrayidx5
+2	%idxprom.lcssa	for.end	81	%idxprom %idxprom.us %idxprom88
+2	%.lcssa86	for.end	82	%1 %10 %18
+2	%.lcssa	for.end	83	%11 %19 %2
+2	%cmp44	for.end	84	%.lcssa %.lcssa86
+2	%value54	if.then46	86	%ansD %call1
+2	%arrayidx51	if.then46	87	%call %idxprom.lcssa %knodesD
+2	%20	if.then46	88	%arrayidx51
+2	%value	if.then46	89	%20 %recordsD
+2	%21	if.then46	90	%value

@@ -1,0 +1,4 @@
+entry
+if.end
+	store	ns
+cleanup

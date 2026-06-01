@@ -1,0 +1,80 @@
+entry
+	0	-1	call	_Z12get_group_idj(i32)
+	1	-1	call	_Z12get_local_idj(i32)
+	2	-1	call	_Z12get_local_idj(i32)
+	3	-1	add	i32
+	4	3	shl	i32
+	5	0 4	mul	i32
+	6	2 3	mul	i32
+	7	1	icmp	i32
+if.then
+	10	0	shl	i32
+	14	13	load	float	1
+	15	9 14	store	float	3
+if.end
+	17	-1	call	_Z7barrierj(i32)
+	23	22	load	float	1
+	24	2	shl	i32
+	27	23 26	store	float	3
+	28	-1	call	_Z7barrierj(i32)
+	29	26	load	float	3
+	31	30	load	float	3
+	32	29 31	fmul	float
+	33	26 32	store	float	3
+	34	-1	call	_Z7barrierj(i32)
+	36	26	load	float	3
+	37	36	fadd	float
+	38	26 37	store	float	3
+	39	-1	call	_Z7barrierj(i32)
+	40	2	and	i32
+	41	40	icmp	i32
+if.then29.1
+	43	2	shl	i32
+	44	43	or	i32
+	46	26	load	float	3
+	47	45	load	float	3
+	48	46 47	fadd	float
+	49	26 48	store	float	3
+if.end41.1
+	51	-1	call	_Z7barrierj(i32)
+	52	2	and	i32
+	53	52	icmp	i32
+if.then29.2
+	55	2	shl	i32
+	56	55	or	i32
+	58	26	load	float	3
+	59	57	load	float	3
+	60	58 59	fadd	float
+	61	26 60	store	float	3
+if.end41.2
+	63	-1	call	_Z7barrierj(i32)
+	64	2	and	i32
+	65	64	icmp	i32
+if.then29.3
+	67	2	shl	i32
+	68	67	or	i32
+	70	26	load	float	3
+	71	69	load	float	3
+	72	70 71	fadd	float
+	73	26 72	store	float	3
+if.end41.3
+	75	-1	call	_Z7barrierj(i32)
+	76	2	and	i32
+	77	76	icmp	i32
+if.then29.4
+	79	2	shl	i32
+	80	79	or	i32
+	82	26	load	float	3
+	83	81	load	float	3
+	84	82 83	fadd	float
+	85	26 84	store	float	3
+if.end41.4
+	87	-1	call	_Z7barrierj(i32)
+	88	26	load	float	3
+	89	22 88	store	float	1
+	90	-1	call	_Z7barrierj(i32)
+if.then48
+	92	0	mul	i32
+	96	95	load	float	3
+	97	94 96	store	float	1
+if.end55

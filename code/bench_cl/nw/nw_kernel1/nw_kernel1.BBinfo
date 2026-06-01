@@ -1,0 +1,146 @@
+entry
+	0	-1	call	get_group_id(i32)
+	1	-1	call	get_local_id(i32)
+	2	-1	add	i32
+	3	0 2	sub	i32
+	4	3	shl	i32
+	5	0	shl	i32
+	6	4	add	i32
+	7	6	mul	i32
+	8	5	add	i32
+	9	7 8	add	i32
+	10	1 9	add	i32
+	11	-1	add	i32
+	12	10 11	add	i32
+	13	10	add	i32
+	14	1	icmp	i32
+if.then
+	17	16	load	i32	1
+	18	17	store	i32	3
+if.end
+	20	-1	call	barrier(i32)
+for.cond.cleanup
+	22	-1	call	barrier(i32)
+	23	1	mul	i32
+	24	23	add	i32
+	25	9 24	add	i32
+	27	26	load	i32	1
+	28	1	add	i32
+	29	28	mul	i32
+	31	27 30	store	i32	3
+	32	-1	call	barrier(i32)
+	34	33	load	i32	1
+	36	34 35	store	i32	3
+	37	-1	call	barrier(i32)
+for.body
+	40	39	mul	i32
+	41	12 40	add	i32
+	43	42	load	i32	1
+	44	39	shl	i32
+	45	1 44	add	i32
+	47	43 46	store	i32	3
+	48	39	or	i32
+	49	48	mul	i32
+	50	12 49	add	i32
+	52	51	load	i32	1
+	53	48	shl	i32
+	54	1 53	add	i32
+	56	52 55	store	i32	3
+	57	39	add	i32
+	58	57	icmp	i32
+		1
+			31
+for.cond.cleanup53
+	60	-1	call	barrier(i32)
+	61	1	add	i32
+	62	1	sub	i32
+	63	62	add	i32
+	64	63	mul	i32
+	65	63	shl	i32
+	66	62	mul	i32
+for.body54
+	69	1 68	icmp	i32
+		1
+			63
+if.then56
+	71	1 68	sub	i32
+	72	71	mul	i32
+	73	1 72	add	i32
+	75	74	load	i32	3
+	76	71	shl	i32
+	77	1 76	add	i32
+	79	78	load	i32	3
+	80	75 79	add	i32
+	81	72	add	i32
+	82	1 81	add	i32
+	84	83	load	i32	3
+	85	84	sub	i32
+	86	28 72	add	i32
+	88	87	load	i32	3
+	89	88	sub	i32
+	90	80 85	icmp	i32
+	91	80 85 90	select	i32
+	92	89 91	icmp	i32
+	93	89 91 92	select	i32
+	94	28 81	add	i32
+	96	93 95	store	i32	3
+		1
+			63
+if.end85
+	98	-1	call	barrier(i32)
+	99	68	add	i32
+	100	99	icmp	i32
+		1
+			63
+for.body93
+	103	1 102	icmp	i32
+		1
+			62
+if.then95
+	105	61 102	sub	i32
+	106	105	add	i32
+	107	64 106	add	i32
+	109	108	load	i32	3
+	110	65 106	add	i32
+	112	111	load	i32	3
+	113	109 112	add	i32
+	114	66 106	add	i32
+	116	115	load	i32	3
+	117	116	sub	i32
+	118	64 105	add	i32
+	120	119	load	i32	3
+	121	120	sub	i32
+	122	113 117	icmp	i32
+	123	113 117 122	select	i32
+	124	121 123	icmp	i32
+	125	121 123 124	select	i32
+	126	66 105	add	i32
+	128	125 127	store	i32	3
+		1
+			62
+if.end126
+	130	-1	call	barrier(i32)
+	131	102	add	i32
+	132	102	icmp	i32
+		1
+			62
+for.body133.preheader
+for.cond.cleanup132
+for.body133
+	137	136	or	i32
+	138	137	mul	i32
+	139	28 138	add	i32
+	141	140	load	i32	3
+	142	136	mul	i32
+	143	12 142	add	i32
+	145	141 144	store	i32	1
+	146	136	add	i32
+	147	146	mul	i32
+	148	28 147	add	i32
+	150	149	load	i32	3
+	151	137	mul	i32
+	152	12 151	add	i32
+	154	150 153	store	i32	1
+	155	146	icmp	i32
+		1
+			31

@@ -1,0 +1,25 @@
+entry
+	1	0	cmp	int	vec1
+for.cond.preheader
+	3	-1	cmp	int	vec1
+for.body.lr.ph
+	6	5	load	double	1	ns
+for.body
+	10	9	load	double	1	ns
+	11	6 10	cmp	int	vec1
+		1
+			8192
+for.inc
+	13	8	add	int	vec1
+	14	13	cmp	int	vec1
+		1
+			8192
+for.end.loopexit
+for.end
+	19	18	cmp	int	vec1
+	20	-1	add	int	vec1
+	24	23	load	i64	1	ns
+	27	24 26	store	i64	1	ns
+	30	29	load	i64	1	ns
+	33	30 32	store	i64	1	ns
+if.end12

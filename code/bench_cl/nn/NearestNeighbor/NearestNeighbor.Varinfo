@@ -1,0 +1,17 @@
+0	%d_locations	-1	-1	0
+0	%d_distances	-1	-1	0
+0	%numRecords	-1	-1	0
+0	%lat	-1	-1	0
+0	%lng	-1	-1	0
+2	%call	entry	0	1
+2	%cmp	entry	1	%call %numRecords
+2	%add.ptr1	if.then	3	%call %d_distances
+2	%lat2	if.then	4	%call %d_locations
+2	%0	if.then	5	%lat2
+2	%sub	if.then	6	%0 %lat
+2	%lng5	if.then	7	%call %d_locations
+2	%1	if.then	8	%lng5
+2	%sub6	if.then	9	%1 %lng
+2	%mul9	if.then	10	%sub6
+2	%2	if.then	11	%mul9 %sub
+2	%call10	if.then	12	%2

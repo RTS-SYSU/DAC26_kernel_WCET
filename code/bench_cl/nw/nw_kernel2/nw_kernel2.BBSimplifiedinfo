@@ -1,0 +1,135 @@
+entry
+	2	-1	sub	int	vec1
+	3	0 2	add	int	vec1
+	4	-1	add	int	vec1
+	5	0 4	sub	int	vec1
+	6	5	shl	int	vec1
+	7	3	shl	int	vec1
+	8	6	add	int	vec1
+	9	8	mul	int	vec1
+	10	7	add	int	vec1
+	11	9 10	add	int	vec1
+	12	1 11	add	int	vec1
+	13	-1	add	int	vec1
+	14	12 13	add	int	vec1
+	15	12	add	int	vec1
+	16	1	cmp	int	vec1
+for.body.preheader
+if.then
+	20	19	load	i32	1	ns
+	21	20	store	i32	3	ns
+for.cond.cleanup
+	24	1	mul	int	vec1
+	25	24	add	int	vec1
+	26	11 25	add	int	vec1
+	28	27	load	i32	1	ns
+	29	1	add	int	vec1
+	30	29	mul	int	vec1
+	32	28 31	store	i32	3	ns
+	35	34	load	i32	1	ns
+	37	35 36	store	i32	3	ns
+for.body
+	41	40	mul	int	vec1
+	42	14 41	add	int	vec1
+	44	43	load	i32	1	ns
+	45	40	shl	int	vec1
+	46	1 45	add	int	vec1
+	48	44 47	store	i32	3	ns
+	49	40	or	int	vec1
+	50	49	mul	int	vec1
+	51	14 50	add	int	vec1
+	53	52	load	i32	1	ns
+	54	49	shl	int	vec1
+	55	1 54	add	int	vec1
+	57	53 56	store	i32	3	ns
+	58	40	add	int	vec1
+	59	58	cmp	int	vec1
+		1
+			31
+for.cond91.preheader
+	61	1	add	int	vec1
+	62	1	sub	int	vec1
+	63	62	add	int	vec1
+	64	63	mul	int	vec1
+	65	63	shl	int	vec1
+	66	62	mul	int	vec1
+for.body55
+	69	1 68	cmp	int	vec1
+		1
+			63
+if.then57
+	71	1 68	sub	int	vec1
+	72	71	mul	int	vec1
+	73	1 72	add	int	vec1
+	75	74	load	i32	3	ns
+	76	71	shl	int	vec1
+	77	1 76	add	int	vec1
+	79	78	load	i32	3	ns
+	80	75 79	add	int	vec1
+	81	72	add	int	vec1
+	82	1 81	add	int	vec1
+	84	83	load	i32	3	ns
+	85	84	sub	int	vec1
+	86	29 72	add	int	vec1
+	88	87	load	i32	3	ns
+	89	88	sub	int	vec1
+	90	80 85	cmp	int	vec1
+	92	89 91	cmp	int	vec1
+	94	29 81	add	int	vec1
+	96	93 95	store	i32	3	ns
+		1
+			63
+if.end86
+	99	68	add	int	vec1
+	100	99	cmp	int	vec1
+		1
+			63
+for.body94
+	103	1 102	cmp	int	vec1
+		1
+			62
+if.then96
+	105	61 102	sub	int	vec1
+	106	105	add	int	vec1
+	107	64 106	add	int	vec1
+	109	108	load	i32	3	ns
+	110	65 106	add	int	vec1
+	112	111	load	i32	3	ns
+	113	109 112	add	int	vec1
+	114	66 106	add	int	vec1
+	116	115	load	i32	3	ns
+	117	116	sub	int	vec1
+	118	64 105	add	int	vec1
+	120	119	load	i32	3	ns
+	121	120	sub	int	vec1
+	122	113 117	cmp	int	vec1
+	124	121 123	cmp	int	vec1
+	126	66 105	add	int	vec1
+	128	125 127	store	i32	3	ns
+		1
+			62
+if.end127
+	131	102	add	int	vec1
+	132	102	cmp	int	vec1
+		1
+			62
+for.body134.preheader
+for.cond.cleanup133
+for.body134
+	137	136	or	int	vec1
+	138	137	mul	int	vec1
+	139	29 138	add	int	vec1
+	141	140	load	i32	3	ns
+	142	136	mul	int	vec1
+	143	14 142	add	int	vec1
+	145	141 144	store	i32	1	ns
+	146	136	add	int	vec1
+	147	146	mul	int	vec1
+	148	29 147	add	int	vec1
+	150	149	load	i32	3	ns
+	151	137	mul	int	vec1
+	152	14 151	add	int	vec1
+	154	150 153	store	i32	1	ns
+	155	146	cmp	int	vec1
+		1
+			31

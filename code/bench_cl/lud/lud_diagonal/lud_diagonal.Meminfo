@@ -1,0 +1,109 @@
+entry
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+for.body8
+for.cond10.preheader
+for.body12.lr.ph
+	load	ns
+for.body12.lr.ph.new
+for.body12
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+for.body37.lr.ph.loopexit.unr-lcssa.loopexit
+for.body37.lr.ph.loopexit.unr-lcssa
+for.body12.epil.preheader
+for.body12.epil
+	load	ns
+	load	ns
+	store	ns
+for.body37.lr.ph.loopexit.epilog-lcssa
+for.body37.lr.ph.loopexit
+for.body37.lr.ph
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+for.body37.lr.ph.new
+for.body37
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+if.end54.critedge
+if.end54.loopexit.unr-lcssa.loopexit
+if.end54.loopexit.unr-lcssa
+for.body37.epil.preheader
+for.body37.epil
+	load	ns
+	load	ns
+	store	ns
+if.end54.loopexit.epilog-lcssa
+if.end54.loopexit
+if.end54
+for.end57
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns

@@ -1,0 +1,84 @@
+entry
+	1	0	cmp	int	vec1
+for.cond.preheader
+	3	-1	cmp	int	vec1
+for.cond2.preheader.lr.ph
+	6	-1	cmp	int	vec1
+	7	-1	and	int	vec1
+	8	-1	cmp	int	vec1
+	9	-1	and	int	vec1
+	10	7	cmp	int	vec1
+for.cond2.preheader
+		1
+			5
+for.body5.lr.ph
+	16	12	mul	int	vec1
+		1
+			5
+for.cond.cleanup
+	21	19 20	store	i32	1	ns
+for.cond.cleanup4.loopexit.unr-lcssa
+		1
+			5
+for.body5.epil
+	30	27	mul	int	vec1
+	32	31	load	float	1	ns
+	34	33	load	float	1	ns
+	35	32 34	fsub	float	vec1
+	37	27	add	int	vec1
+	38	29	add	int	vec1
+	39	7 38	cmp	int	vec1
+		2
+			5
+for.cond.cleanup4
+	42	13 41	cmp	int	vec1
+	45	12	add	int	vec1
+	46	45	cmp	int	vec1
+		1
+			5
+for.body5
+	51	48	mul	int	vec1
+	53	52	load	float	1	ns
+	55	54	load	float	1	ns
+	56	53 55	fsub	float	vec1
+	58	48	or	int	vec1
+	59	58	mul	int	vec1
+	61	60	load	float	1	ns
+	63	62	load	float	1	ns
+	64	61 63	fsub	float	vec1
+	66	48	or	int	vec1
+	67	66	mul	int	vec1
+	69	68	load	float	1	ns
+	71	70	load	float	1	ns
+	72	69 71	fsub	float	vec1
+	74	48	or	int	vec1
+	75	74	mul	int	vec1
+	77	76	load	float	1	ns
+	79	78	load	float	1	ns
+	80	77 79	fsub	float	vec1
+	82	48	or	int	vec1
+	83	82	mul	int	vec1
+	85	84	load	float	1	ns
+	87	86	load	float	1	ns
+	88	85 87	fsub	float	vec1
+	90	48	or	int	vec1
+	91	90	mul	int	vec1
+	93	92	load	float	1	ns
+	95	94	load	float	1	ns
+	96	93 95	fsub	float	vec1
+	98	48	or	int	vec1
+	99	98	mul	int	vec1
+	101	100	load	float	1	ns
+	103	102	load	float	1	ns
+	104	101 103	fsub	float	vec1
+	106	48	or	int	vec1
+	107	106	mul	int	vec1
+	109	108	load	float	1	ns
+	111	110	load	float	1	ns
+	112	109 111	fsub	float	vec1
+	114	48	add	int	vec1
+	115	50	add	int	vec1
+	116	9 115	cmp	int	vec1
+		2
+			10
+if.end23

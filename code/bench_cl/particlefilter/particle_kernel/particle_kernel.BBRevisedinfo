@@ -1,0 +1,30 @@
+entry
+	1	0	icmp	i32
+for.cond.preheader
+	3	-1	icmp	i32
+for.body.lr.ph
+	6	5	load	double	1	ns
+for.body
+	10	9	load	double	1	ns
+	11	6 10	fcmp	i1
+		1
+			8192
+for.inc
+	13	8	add	i32
+	14	13	icmp	i32
+		1
+			8192
+for.end.loopexit
+for.end
+	19	18	icmp	i32
+	20	-1	add	i32
+	21	18 19 20	select	i32
+	23	22	bitcast	ptr addrspace(1)
+	24	23	load	i64	1	ns
+	26	25	bitcast	ptr addrspace(1)
+	27	24 26	store	i64	1	ns
+	29	28	bitcast	ptr addrspace(1)
+	30	29	load	i64	1	ns
+	32	31	bitcast	ptr addrspace(1)
+	33	30 32	store	i64	1	ns
+if.end12

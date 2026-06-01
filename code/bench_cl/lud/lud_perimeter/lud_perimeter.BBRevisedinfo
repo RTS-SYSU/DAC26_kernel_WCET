@@ -1,0 +1,701 @@
+entry
+	2	1	icmp	i32
+for.cond62.preheader.preheader
+	4	-1	mul	i32
+	5	4	add	i32
+	6	1 5	add	i32
+	8	7	bitcast	ptr addrspace(1)
+	9	8	load	i32	1	ns
+	11	10	bitcast	ptr addrspace(3)
+	12	9 11	store	i32	3	ns
+	13	5	add	i32
+	14	1 13	add	i32
+	16	15	bitcast	ptr addrspace(1)
+	17	16	load	i32	1	ns
+	18	1	add	i32
+	20	19	bitcast	ptr addrspace(3)
+	21	17 20	store	i32	3	ns
+	22	13	add	i32
+	23	1 22	add	i32
+	25	24	bitcast	ptr addrspace(1)
+	26	25	load	i32	1	ns
+	27	1	add	i32
+	29	28	bitcast	ptr addrspace(3)
+	30	26 29	store	i32	3	ns
+	31	22	add	i32
+	32	1 31	add	i32
+	34	33	bitcast	ptr addrspace(1)
+	35	34	load	i32	1	ns
+	36	1	add	i32
+	38	37	bitcast	ptr addrspace(3)
+	39	35 38	store	i32	3	ns
+	40	31	add	i32
+	41	1 40	add	i32
+	43	42	bitcast	ptr addrspace(1)
+	44	43	load	i32	1	ns
+	45	1	add	i32
+	47	46	bitcast	ptr addrspace(3)
+	48	44 47	store	i32	3	ns
+	49	40	add	i32
+	50	1 49	add	i32
+	52	51	bitcast	ptr addrspace(1)
+	53	52	load	i32	1	ns
+	54	1	add	i32
+	56	55	bitcast	ptr addrspace(3)
+	57	53 56	store	i32	3	ns
+	58	49	add	i32
+	59	1 58	add	i32
+	61	60	bitcast	ptr addrspace(1)
+	62	61	load	i32	1	ns
+	63	1	add	i32
+	65	64	bitcast	ptr addrspace(3)
+	66	62 65	store	i32	3	ns
+	67	58	add	i32
+	68	1 67	add	i32
+	70	69	bitcast	ptr addrspace(1)
+	71	70	load	i32	1	ns
+	72	1	add	i32
+	74	73	bitcast	ptr addrspace(3)
+	75	71 74	store	i32	3	ns
+	76	0	shl	i32
+	77	76	add	i32
+	78	1 77	add	i32
+	79	5 78	add	i32
+	81	80	bitcast	ptr addrspace(1)
+	82	81	load	i32	1	ns
+	84	83	bitcast	ptr addrspace(3)
+	85	82 84	store	i32	3	ns
+	86	13 78	add	i32
+	88	87	bitcast	ptr addrspace(1)
+	89	88	load	i32	1	ns
+	91	90	bitcast	ptr addrspace(3)
+	92	89 91	store	i32	3	ns
+	93	22 78	add	i32
+	95	94	bitcast	ptr addrspace(1)
+	96	95	load	i32	1	ns
+	98	97	bitcast	ptr addrspace(3)
+	99	96 98	store	i32	3	ns
+	100	31 78	add	i32
+	102	101	bitcast	ptr addrspace(1)
+	103	102	load	i32	1	ns
+	105	104	bitcast	ptr addrspace(3)
+	106	103 105	store	i32	3	ns
+	107	40 78	add	i32
+	109	108	bitcast	ptr addrspace(1)
+	110	109	load	i32	1	ns
+	112	111	bitcast	ptr addrspace(3)
+	113	110 112	store	i32	3	ns
+	114	49 78	add	i32
+	116	115	bitcast	ptr addrspace(1)
+	117	116	load	i32	1	ns
+	119	118	bitcast	ptr addrspace(3)
+	120	117 119	store	i32	3	ns
+	121	58 78	add	i32
+	123	122	bitcast	ptr addrspace(1)
+	124	123	load	i32	1	ns
+	126	125	bitcast	ptr addrspace(3)
+	127	124 126	store	i32	3	ns
+	128	67 78	add	i32
+	130	129	bitcast	ptr addrspace(1)
+	131	130	load	i32	1	ns
+	133	132	bitcast	ptr addrspace(3)
+	134	131 133	store	i32	3	ns
+	135	67	add	i32
+	136	78 135	add	i32
+	138	137	bitcast	ptr addrspace(1)
+	139	138	load	i32	1	ns
+	140	1	add	i32
+	142	141	bitcast	ptr addrspace(3)
+	143	139 142	store	i32	3	ns
+	144	135	add	i32
+	145	78 144	add	i32
+	147	146	bitcast	ptr addrspace(1)
+	148	147	load	i32	1	ns
+	149	1	add	i32
+	151	150	bitcast	ptr addrspace(3)
+	152	148 151	store	i32	3	ns
+	153	144	add	i32
+	154	78 153	add	i32
+	156	155	bitcast	ptr addrspace(1)
+	157	156	load	i32	1	ns
+	158	1	add	i32
+	160	159	bitcast	ptr addrspace(3)
+	161	157 160	store	i32	3	ns
+	162	153	add	i32
+	163	78 162	add	i32
+	165	164	bitcast	ptr addrspace(1)
+	166	165	load	i32	1	ns
+	167	1	add	i32
+	169	168	bitcast	ptr addrspace(3)
+	170	166 169	store	i32	3	ns
+	171	162	add	i32
+	172	78 171	add	i32
+	174	173	bitcast	ptr addrspace(1)
+	175	174	load	i32	1	ns
+	176	1	add	i32
+	178	177	bitcast	ptr addrspace(3)
+	179	175 178	store	i32	3	ns
+	180	171	add	i32
+	181	78 180	add	i32
+	183	182	bitcast	ptr addrspace(1)
+	184	183	load	i32	1	ns
+	185	1	add	i32
+	187	186	bitcast	ptr addrspace(3)
+	188	184 187	store	i32	3	ns
+	189	180	add	i32
+	190	78 189	add	i32
+	192	191	bitcast	ptr addrspace(1)
+	193	192	load	i32	1	ns
+	194	1	add	i32
+	196	195	bitcast	ptr addrspace(3)
+	197	193 196	store	i32	3	ns
+	198	189	add	i32
+	199	78 198	add	i32
+	201	200	bitcast	ptr addrspace(1)
+	202	201	load	i32	1	ns
+	203	1	add	i32
+	205	204	bitcast	ptr addrspace(3)
+	206	202 205	store	i32	3	ns
+	207	-1	call	barrier	i32
+for.body64.lr.ph
+	211	209	add	i32
+	212	210	shl	i32
+	213	1 212	add	i32
+	215	214	load	float	3	ns
+	216	211	and	i32
+	217	209	icmp	i32
+		1
+			14
+for.body64.lr.ph.new
+	219	211 216	sub	i32
+		1
+			14
+for.body64
+	224	212 222	add	i32
+	226	225	load	float	3	ns
+	227	222	shl	i32
+	228	1 227	add	i32
+	230	229	load	float	3	ns
+	231	226	fsub	float
+	232	221 230 231	call	llvm.fmuladd.f32	float, float, float
+	233	214 232	store	float	3	ns
+	234	222	or	i32
+	235	212 234	add	i32
+	237	236	load	float	3	ns
+	238	234	shl	i32
+	239	1 238	add	i32
+	241	240	load	float	3	ns
+	242	237	fsub	float
+	243	232 241 242	call	llvm.fmuladd.f32	float, float, float
+	244	214 243	store	float	3	ns
+	245	222	add	i32
+	246	223	add	i32
+	247	246	icmp	i32
+		2
+			7
+for.inc78.unr-lcssa.loopexit
+		1
+			14
+for.inc78.unr-lcssa
+	252	216	icmp	i32
+		1
+			14
+for.body64.epil.preheader
+		1
+			14
+for.body64.epil
+	255	212 251	add	i32
+	257	256	load	float	3	ns
+	258	251	shl	i32
+	259	1 258	add	i32
+	261	260	load	float	3	ns
+	262	257	fsub	float
+	263	250 261 262	call	llvm.fmuladd.f32	float, float, float
+	264	214 263	store	float	3	ns
+		1
+			14
+for.inc78.epilog-lcssa
+		1
+			14
+for.inc78
+	267	210	add	i32
+	268	267	icmp	i32
+	269	209	add	i32
+		1
+			14
+if.else81
+	271	1	add	i32
+	272	-1	add	i32
+	273	272	mul	i32
+	274	273	add	i32
+	275	271 274	add	i32
+	277	276	bitcast	ptr addrspace(1)
+	278	277	load	i32	1	ns
+	279	1	add	i32
+	281	280	bitcast	ptr addrspace(3)
+	282	278 281	store	i32	3	ns
+	283	274	add	i32
+	284	271 283	add	i32
+	286	285	bitcast	ptr addrspace(1)
+	287	286	load	i32	1	ns
+	288	1	add	i32
+	290	289	bitcast	ptr addrspace(3)
+	291	287 290	store	i32	3	ns
+	292	283	add	i32
+	293	271 292	add	i32
+	295	294	bitcast	ptr addrspace(1)
+	296	295	load	i32	1	ns
+	297	1	add	i32
+	299	298	bitcast	ptr addrspace(3)
+	300	296 299	store	i32	3	ns
+	301	292	add	i32
+	302	271 301	add	i32
+	304	303	bitcast	ptr addrspace(1)
+	305	304	load	i32	1	ns
+	306	1	add	i32
+	308	307	bitcast	ptr addrspace(3)
+	309	305 308	store	i32	3	ns
+	310	301	add	i32
+	311	271 310	add	i32
+	313	312	bitcast	ptr addrspace(1)
+	314	313	load	i32	1	ns
+	315	1	add	i32
+	317	316	bitcast	ptr addrspace(3)
+	318	314 317	store	i32	3	ns
+	319	310	add	i32
+	320	271 319	add	i32
+	322	321	bitcast	ptr addrspace(1)
+	323	322	load	i32	1	ns
+	324	1	add	i32
+	326	325	bitcast	ptr addrspace(3)
+	327	323 326	store	i32	3	ns
+	328	319	add	i32
+	329	271 328	add	i32
+	331	330	bitcast	ptr addrspace(1)
+	332	331	load	i32	1	ns
+	333	1	add	i32
+	335	334	bitcast	ptr addrspace(3)
+	336	332 335	store	i32	3	ns
+	337	328	add	i32
+	338	271 337	add	i32
+	340	339	bitcast	ptr addrspace(1)
+	341	340	load	i32	1	ns
+	342	1	add	i32
+	344	343	bitcast	ptr addrspace(3)
+	345	341 344	store	i32	3	ns
+	346	0	shl	i32
+	347	-1	add	i32
+	348	346 347	add	i32
+	349	348	mul	i32
+	350	349	add	i32
+	351	271 350	add	i32
+	353	352	bitcast	ptr addrspace(1)
+	354	353	load	i32	1	ns
+	356	355	bitcast	ptr addrspace(3)
+	357	354 356	store	i32	3	ns
+	358	350	add	i32
+	359	271 358	add	i32
+	361	360	bitcast	ptr addrspace(1)
+	362	361	load	i32	1	ns
+	364	363	bitcast	ptr addrspace(3)
+	365	362 364	store	i32	3	ns
+	366	358	add	i32
+	367	271 366	add	i32
+	369	368	bitcast	ptr addrspace(1)
+	370	369	load	i32	1	ns
+	371	1	add	i32
+	373	372	bitcast	ptr addrspace(3)
+	374	370 373	store	i32	3	ns
+	375	366	add	i32
+	376	271 375	add	i32
+	378	377	bitcast	ptr addrspace(1)
+	379	378	load	i32	1	ns
+	380	1	add	i32
+	382	381	bitcast	ptr addrspace(3)
+	383	379 382	store	i32	3	ns
+	384	375	add	i32
+	385	271 384	add	i32
+	387	386	bitcast	ptr addrspace(1)
+	388	387	load	i32	1	ns
+	389	1	add	i32
+	391	390	bitcast	ptr addrspace(3)
+	392	388 391	store	i32	3	ns
+	393	384	add	i32
+	394	271 393	add	i32
+	396	395	bitcast	ptr addrspace(1)
+	397	396	load	i32	1	ns
+	398	1	add	i32
+	400	399	bitcast	ptr addrspace(3)
+	401	397 400	store	i32	3	ns
+	402	393	add	i32
+	403	271 402	add	i32
+	405	404	bitcast	ptr addrspace(1)
+	406	405	load	i32	1	ns
+	407	1	add	i32
+	409	408	bitcast	ptr addrspace(3)
+	410	406 409	store	i32	3	ns
+	411	402	add	i32
+	412	271 411	add	i32
+	414	413	bitcast	ptr addrspace(1)
+	415	414	load	i32	1	ns
+	416	1	add	i32
+	418	417	bitcast	ptr addrspace(3)
+	419	415 418	store	i32	3	ns
+	420	411	add	i32
+	421	271 420	add	i32
+	423	422	bitcast	ptr addrspace(1)
+	424	423	load	i32	1	ns
+	426	425	bitcast	ptr addrspace(3)
+	427	424 426	store	i32	3	ns
+	428	420	add	i32
+	429	271 428	add	i32
+	431	430	bitcast	ptr addrspace(1)
+	432	431	load	i32	1	ns
+	434	433	bitcast	ptr addrspace(3)
+	435	432 434	store	i32	3	ns
+	436	428	add	i32
+	437	271 436	add	i32
+	439	438	bitcast	ptr addrspace(1)
+	440	439	load	i32	1	ns
+	442	441	bitcast	ptr addrspace(3)
+	443	440 442	store	i32	3	ns
+	444	436	add	i32
+	445	271 444	add	i32
+	447	446	bitcast	ptr addrspace(1)
+	448	447	load	i32	1	ns
+	450	449	bitcast	ptr addrspace(3)
+	451	448 450	store	i32	3	ns
+	452	444	add	i32
+	453	271 452	add	i32
+	455	454	bitcast	ptr addrspace(1)
+	456	455	load	i32	1	ns
+	458	457	bitcast	ptr addrspace(3)
+	459	456 458	store	i32	3	ns
+	460	452	add	i32
+	461	271 460	add	i32
+	463	462	bitcast	ptr addrspace(1)
+	464	463	load	i32	1	ns
+	466	465	bitcast	ptr addrspace(3)
+	467	464 466	store	i32	3	ns
+	468	460	add	i32
+	469	271 468	add	i32
+	471	470	bitcast	ptr addrspace(1)
+	472	471	load	i32	1	ns
+	474	473	bitcast	ptr addrspace(3)
+	475	472 474	store	i32	3	ns
+	476	468	add	i32
+	477	271 476	add	i32
+	479	478	bitcast	ptr addrspace(1)
+	480	479	load	i32	1	ns
+	482	481	bitcast	ptr addrspace(3)
+	483	480 482	store	i32	3	ns
+	484	-1	call	barrier	i32
+	485	1	shl	i32
+	486	485	add	i32
+for.cond86.preheader
+	489	488	icmp	i32
+	490	486 488	add	i32
+		1
+			15
+for.body88.lr.ph
+	493	491	load	float	3	ns
+	494	488	and	i32
+	495	488	icmp	i32
+		1
+			15
+for.body88.lr.ph.new
+	497	488 494	sub	i32
+		1
+			15
+for.body88
+	502	486 500	add	i32
+	504	503	load	float	3	ns
+	505	500	shl	i32
+	506	488 505	add	i32
+	508	507	load	float	3	ns
+	509	504	fsub	float
+	510	499 508 509	call	llvm.fmuladd.f32	float, float, float
+	511	491 510	store	float	3	ns
+	512	500	or	i32
+	513	486 512	add	i32
+	515	514	load	float	3	ns
+	516	512	shl	i32
+	517	488 516	add	i32
+	519	518	load	float	3	ns
+	520	515	fsub	float
+	521	510 519 520	call	llvm.fmuladd.f32	float, float, float
+	522	491 521	store	float	3	ns
+	523	500	add	i32
+	524	501	add	i32
+	525	524	icmp	i32
+		2
+			3
+for.end102.loopexit.unr-lcssa.loopexit
+		1
+			15
+for.end102.loopexit.unr-lcssa
+	530	494	icmp	i32
+		1
+			15
+for.body88.epil.preheader
+		1
+			15
+for.body88.epil
+	533	486 529	add	i32
+	535	534	load	float	3	ns
+	536	529	shl	i32
+	537	488 536	add	i32
+	539	538	load	float	3	ns
+	540	535	fsub	float
+	541	528 539 540	call	llvm.fmuladd.f32	float, float, float
+	542	491 541	store	float	3	ns
+		1
+			15
+for.end102.loopexit.epilog-lcssa
+		1
+			15
+for.end102.loopexit
+		1
+			15
+for.end102
+	546	488	mul	i32
+	548	547	load	float	3	ns
+	549	491	load	float	3	ns
+	550	548 549	fdiv	float
+	551	491 550	store	float	3	ns
+	552	488	add	i32
+	553	552	icmp	i32
+		1
+			15
+if.end112.loopexit
+if.end112.loopexit306
+if.end112
+	557	-1	call	barrier	i32
+if.then114
+	559	-1	add	i32
+	560	559	mul	i32
+	561	560	add	i32
+	562	0	shl	i32
+	563	562	add	i32
+	564	1 563	add	i32
+	565	1	add	i32
+	567	566	bitcast	ptr addrspace(3)
+	568	567	load	i32	3	ns
+	569	561 564	add	i32
+	571	570	bitcast	ptr addrspace(1)
+	572	568 571	store	i32	1	ns
+	573	561	add	i32
+	574	1	add	i32
+	576	575	bitcast	ptr addrspace(3)
+	577	576	load	i32	3	ns
+	578	564 573	add	i32
+	580	579	bitcast	ptr addrspace(1)
+	581	577 580	store	i32	1	ns
+	582	573	add	i32
+	583	1	add	i32
+	585	584	bitcast	ptr addrspace(3)
+	586	585	load	i32	3	ns
+	587	564 582	add	i32
+	589	588	bitcast	ptr addrspace(1)
+	590	586 589	store	i32	1	ns
+	591	582	add	i32
+	592	1	add	i32
+	594	593	bitcast	ptr addrspace(3)
+	595	594	load	i32	3	ns
+	596	564 591	add	i32
+	598	597	bitcast	ptr addrspace(1)
+	599	595 598	store	i32	1	ns
+	600	591	add	i32
+	601	1	add	i32
+	603	602	bitcast	ptr addrspace(3)
+	604	603	load	i32	3	ns
+	605	564 600	add	i32
+	607	606	bitcast	ptr addrspace(1)
+	608	604 607	store	i32	1	ns
+	609	600	add	i32
+	610	1	add	i32
+	612	611	bitcast	ptr addrspace(3)
+	613	612	load	i32	3	ns
+	614	564 609	add	i32
+	616	615	bitcast	ptr addrspace(1)
+	617	613 616	store	i32	1	ns
+	618	609	add	i32
+	619	1	add	i32
+	621	620	bitcast	ptr addrspace(3)
+	622	621	load	i32	3	ns
+	623	564 618	add	i32
+	625	624	bitcast	ptr addrspace(1)
+	626	622 625	store	i32	1	ns
+	627	618	add	i32
+	628	1	add	i32
+	630	629	bitcast	ptr addrspace(3)
+	631	630	load	i32	3	ns
+	632	564 627	add	i32
+	634	633	bitcast	ptr addrspace(1)
+	635	631 634	store	i32	1	ns
+	636	627	add	i32
+	637	1	add	i32
+	639	638	bitcast	ptr addrspace(3)
+	640	639	load	i32	3	ns
+	641	564 636	add	i32
+	643	642	bitcast	ptr addrspace(1)
+	644	640 643	store	i32	1	ns
+	645	636	add	i32
+	646	1	add	i32
+	648	647	bitcast	ptr addrspace(3)
+	649	648	load	i32	3	ns
+	650	564 645	add	i32
+	652	651	bitcast	ptr addrspace(1)
+	653	649 652	store	i32	1	ns
+	654	645	add	i32
+	655	1	add	i32
+	657	656	bitcast	ptr addrspace(3)
+	658	657	load	i32	3	ns
+	659	564 654	add	i32
+	661	660	bitcast	ptr addrspace(1)
+	662	658 661	store	i32	1	ns
+	663	654	add	i32
+	664	1	add	i32
+	666	665	bitcast	ptr addrspace(3)
+	667	666	load	i32	3	ns
+	668	564 663	add	i32
+	670	669	bitcast	ptr addrspace(1)
+	671	667 670	store	i32	1	ns
+	672	663	add	i32
+	673	1	add	i32
+	675	674	bitcast	ptr addrspace(3)
+	676	675	load	i32	3	ns
+	677	564 672	add	i32
+	679	678	bitcast	ptr addrspace(1)
+	680	676 679	store	i32	1	ns
+	681	672	add	i32
+	682	1	add	i32
+	684	683	bitcast	ptr addrspace(3)
+	685	684	load	i32	3	ns
+	686	564 681	add	i32
+	688	687	bitcast	ptr addrspace(1)
+	689	685 688	store	i32	1	ns
+	690	681	add	i32
+	691	1	add	i32
+	693	692	bitcast	ptr addrspace(3)
+	694	693	load	i32	3	ns
+	695	564 690	add	i32
+	697	696	bitcast	ptr addrspace(1)
+	698	694 697	store	i32	1	ns
+if.else133
+	700	1	add	i32
+	701	0	shl	i32
+	702	-1	add	i32
+	703	701 702	add	i32
+	704	703	mul	i32
+	705	704	add	i32
+	707	706	bitcast	ptr addrspace(3)
+	708	707	load	i32	3	ns
+	709	700 705	add	i32
+	711	710	bitcast	ptr addrspace(1)
+	712	708 711	store	i32	1	ns
+	713	705	add	i32
+	715	714	bitcast	ptr addrspace(3)
+	716	715	load	i32	3	ns
+	717	700 713	add	i32
+	719	718	bitcast	ptr addrspace(1)
+	720	716 719	store	i32	1	ns
+	721	713	add	i32
+	722	1	add	i32
+	724	723	bitcast	ptr addrspace(3)
+	725	724	load	i32	3	ns
+	726	700 721	add	i32
+	728	727	bitcast	ptr addrspace(1)
+	729	725 728	store	i32	1	ns
+	730	721	add	i32
+	731	1	add	i32
+	733	732	bitcast	ptr addrspace(3)
+	734	733	load	i32	3	ns
+	735	700 730	add	i32
+	737	736	bitcast	ptr addrspace(1)
+	738	734 737	store	i32	1	ns
+	739	730	add	i32
+	740	1	add	i32
+	742	741	bitcast	ptr addrspace(3)
+	743	742	load	i32	3	ns
+	744	700 739	add	i32
+	746	745	bitcast	ptr addrspace(1)
+	747	743 746	store	i32	1	ns
+	748	739	add	i32
+	749	1	add	i32
+	751	750	bitcast	ptr addrspace(3)
+	752	751	load	i32	3	ns
+	753	700 748	add	i32
+	755	754	bitcast	ptr addrspace(1)
+	756	752 755	store	i32	1	ns
+	757	748	add	i32
+	758	1	add	i32
+	760	759	bitcast	ptr addrspace(3)
+	761	760	load	i32	3	ns
+	762	700 757	add	i32
+	764	763	bitcast	ptr addrspace(1)
+	765	761 764	store	i32	1	ns
+	766	757	add	i32
+	767	1	add	i32
+	769	768	bitcast	ptr addrspace(3)
+	770	769	load	i32	3	ns
+	771	700 766	add	i32
+	773	772	bitcast	ptr addrspace(1)
+	774	770 773	store	i32	1	ns
+	775	766	add	i32
+	776	1	add	i32
+	778	777	bitcast	ptr addrspace(3)
+	779	778	load	i32	3	ns
+	780	700 775	add	i32
+	782	781	bitcast	ptr addrspace(1)
+	783	779 782	store	i32	1	ns
+	784	775	add	i32
+	785	1	add	i32
+	787	786	bitcast	ptr addrspace(3)
+	788	787	load	i32	3	ns
+	789	700 784	add	i32
+	791	790	bitcast	ptr addrspace(1)
+	792	788 791	store	i32	1	ns
+	793	784	add	i32
+	794	1	add	i32
+	796	795	bitcast	ptr addrspace(3)
+	797	796	load	i32	3	ns
+	798	700 793	add	i32
+	800	799	bitcast	ptr addrspace(1)
+	801	797 800	store	i32	1	ns
+	802	793	add	i32
+	803	1	add	i32
+	805	804	bitcast	ptr addrspace(3)
+	806	805	load	i32	3	ns
+	807	700 802	add	i32
+	809	808	bitcast	ptr addrspace(1)
+	810	806 809	store	i32	1	ns
+	811	802	add	i32
+	812	1	add	i32
+	814	813	bitcast	ptr addrspace(3)
+	815	814	load	i32	3	ns
+	816	700 811	add	i32
+	818	817	bitcast	ptr addrspace(1)
+	819	815 818	store	i32	1	ns
+	820	811	add	i32
+	821	1	add	i32
+	823	822	bitcast	ptr addrspace(3)
+	824	823	load	i32	3	ns
+	825	700 820	add	i32
+	827	826	bitcast	ptr addrspace(1)
+	828	824 827	store	i32	1	ns
+	829	820	add	i32
+	830	1	add	i32
+	832	831	bitcast	ptr addrspace(3)
+	833	832	load	i32	3	ns
+	834	700 829	add	i32
+	836	835	bitcast	ptr addrspace(1)
+	837	833 836	store	i32	1	ns
+	838	829	add	i32
+	839	1	add	i32
+	841	840	bitcast	ptr addrspace(3)
+	842	841	load	i32	3	ns
+	843	700 838	add	i32
+	845	844	bitcast	ptr addrspace(1)
+	846	842 845	store	i32	1	ns
+if.end152

@@ -1,0 +1,67 @@
+entry
+	2	1	mul	int	vec1
+	3	0 2	add	int	vec1
+	4	-1	mul	int	vec1
+	5	0	cmp	int	vec1
+	7	3 6	add	int	vec1
+	8	-1	add	int	vec1
+	9	0 8	cmp	int	vec1
+	11	3 10	add	int	vec1
+	12	1	cmp	int	vec1
+	14	3 13	sub	int	vec1
+	15	-1	add	int	vec1
+	16	1 15	cmp	int	vec1
+	18	3 17	add	int	vec1
+	20	19	load	float	1	ns
+	21	3 4	add	int	vec1
+	23	22	load	float	1	ns
+	25	24	load	float	1	ns
+	26	25	fmul	float	vec1
+	29	28	load	float	1	ns
+	32	31	load	float	1	ns
+	35	34	load	float	1	ns
+	40	39	load	float	1	ns
+	44	42 43	store	float	1	ns
+	45	4 18	add	int	vec1
+	46	4 14	add	int	vec1
+	47	4 11	add	int	vec1
+	48	4 7	add	int	vec1
+	49	-1	add	int	vec1
+	50	49	cmp	int	vec1
+for.body.preheader
+	52	49	mul	int	vec1
+	53	1 52	add	int	vec1
+	54	53	mul	int	vec1
+	55	0 54	add	int	vec1
+	56	0 17	add	int	vec1
+	57	54 56	add	int	vec1
+	58	10 55	add	int	vec1
+for.cond.cleanup.loopexit
+	60	13 55	sub	int	vec1
+	61	6 55	add	int	vec1
+for.cond.cleanup
+	71	70	load	float	1	ns
+	72	71	fmul	float	vec1
+	75	74	load	float	1	ns
+	78	77	load	float	1	ns
+	81	80	load	float	1	ns
+	86	85	load	float	1	ns
+	90	88 89	store	float	1	ns
+for.body
+	100	4 99	add	int	vec1
+	102	101	load	float	1	ns
+	104	103	load	float	1	ns
+	105	104	fmul	float	vec1
+	108	107	load	float	1	ns
+	111	110	load	float	1	ns
+	114	113	load	float	1	ns
+	119	118	load	float	1	ns
+	123	121 122	store	float	1	ns
+	124	96	add	int	vec1
+	125	4 95	add	int	vec1
+	126	4 94	add	int	vec1
+	127	4 93	add	int	vec1
+	128	4 92	add	int	vec1
+	129	49 124	cmp	int	vec1
+		1
+			4

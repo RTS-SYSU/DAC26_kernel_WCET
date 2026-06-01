@@ -1,0 +1,22 @@
+0	%m_dev	-1	-1	0
+0	%a_dev	-1	-1	0
+0	%b_dev	-1	-1	0
+0	%size	-1	-1	0
+0	%t	-1	-1	0
+2	%call	entry	0	1
+2	%sub	entry	1	%size
+2	%sub1	entry	2	%sub %t
+2	%cmp	entry	3	%call %sub1
+2	%add	if.then	5	%t
+2	%add2	if.then	6	%add %call
+2	%mul	if.then	7	%add2 %size
+2	%add.ptr	if.then	8	%a_dev %mul
+2	%add.ptr3	if.then	9	%add.ptr %t
+2	%0	if.then	10	%add.ptr3
+2	%mul4	if.then	11	%size %t
+2	%add.ptr5	if.then	12	%a_dev %mul4
+2	%add.ptr6	if.then	13	%add.ptr5 %t
+2	%1	if.then	14	%add.ptr6
+2	%div	if.then	15	%0 %1
+2	%add.ptr10	if.then	16	%m_dev %mul
+2	%add.ptr11	if.then	17	%add.ptr10 %t

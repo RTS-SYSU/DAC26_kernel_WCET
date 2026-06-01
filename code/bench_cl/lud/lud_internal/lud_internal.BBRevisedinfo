@@ -1,0 +1,107 @@
+entry
+	4	1	shl	i32
+	5	0	shl	i32
+	6	-1	add	i32
+	7	5 6	add	i32
+	8	3	add	i32
+	9	8	mul	i32
+	10	2 7	add	i32
+	11	9 10	add	i32
+	13	12	bitcast	ptr addrspace(1)
+	14	13	load	i32	1	ns
+	15	3	shl	i32
+	16	2 15	add	i32
+	18	17	bitcast	ptr addrspace(3)
+	19	14 18	store	i32	3	ns
+	20	4 6	add	i32
+	21	3 20	add	i32
+	22	21	mul	i32
+	23	2	add	i32
+	24	22 23	add	i32
+	26	25	bitcast	ptr addrspace(1)
+	27	26	load	i32	1	ns
+	29	28	bitcast	ptr addrspace(3)
+	30	27 29	store	i32	3	ns
+	31	-1	call	barrier	i32
+	33	32	load	float	3	ns
+	35	34	load	float	3	ns
+	36	33 35	call	llvm.fmuladd.f32	float, float, float
+	37	15	or	i32
+	39	38	load	float	3	ns
+	40	2	add	i32
+	42	41	load	float	3	ns
+	43	36 39 42	call	llvm.fmuladd.f32	float, float, float
+	44	15	or	i32
+	46	45	load	float	3	ns
+	47	2	add	i32
+	49	48	load	float	3	ns
+	50	43 46 49	call	llvm.fmuladd.f32	float, float, float
+	51	15	or	i32
+	53	52	load	float	3	ns
+	54	2	add	i32
+	56	55	load	float	3	ns
+	57	50 53 56	call	llvm.fmuladd.f32	float, float, float
+	58	15	or	i32
+	60	59	load	float	3	ns
+	61	2	add	i32
+	63	62	load	float	3	ns
+	64	57 60 63	call	llvm.fmuladd.f32	float, float, float
+	65	15	or	i32
+	67	66	load	float	3	ns
+	68	2	add	i32
+	70	69	load	float	3	ns
+	71	64 67 70	call	llvm.fmuladd.f32	float, float, float
+	72	15	or	i32
+	74	73	load	float	3	ns
+	75	2	add	i32
+	77	76	load	float	3	ns
+	78	71 74 77	call	llvm.fmuladd.f32	float, float, float
+	79	15	or	i32
+	81	80	load	float	3	ns
+	82	2	add	i32
+	84	83	load	float	3	ns
+	85	78 81 84	call	llvm.fmuladd.f32	float, float, float
+	86	15	or	i32
+	88	87	load	float	3	ns
+	89	2	add	i32
+	91	90	load	float	3	ns
+	92	85 88 91	call	llvm.fmuladd.f32	float, float, float
+	93	15	or	i32
+	95	94	load	float	3	ns
+	96	2	add	i32
+	98	97	load	float	3	ns
+	99	92 95 98	call	llvm.fmuladd.f32	float, float, float
+	100	15	or	i32
+	102	101	load	float	3	ns
+	103	2	add	i32
+	105	104	load	float	3	ns
+	106	99 102 105	call	llvm.fmuladd.f32	float, float, float
+	107	15	or	i32
+	109	108	load	float	3	ns
+	110	2	add	i32
+	112	111	load	float	3	ns
+	113	106 109 112	call	llvm.fmuladd.f32	float, float, float
+	114	15	or	i32
+	116	115	load	float	3	ns
+	117	2	add	i32
+	119	118	load	float	3	ns
+	120	113 116 119	call	llvm.fmuladd.f32	float, float, float
+	121	15	or	i32
+	123	122	load	float	3	ns
+	124	2	add	i32
+	126	125	load	float	3	ns
+	127	120 123 126	call	llvm.fmuladd.f32	float, float, float
+	128	15	or	i32
+	130	129	load	float	3	ns
+	131	2	add	i32
+	133	132	load	float	3	ns
+	134	127 130 133	call	llvm.fmuladd.f32	float, float, float
+	135	15	or	i32
+	137	136	load	float	3	ns
+	138	2	add	i32
+	140	139	load	float	3	ns
+	141	134 137 140	call	llvm.fmuladd.f32	float, float, float
+	142	10 22	add	i32
+	144	143	load	float	1	ns
+	145	141 144	fsub	float
+	146	143 145	store	float	1	ns

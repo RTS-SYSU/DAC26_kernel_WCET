@@ -1,0 +1,140 @@
+0	%iteration	-1	-1	0
+0	%power	-1	-1	0
+0	%temp_src	-1	-1	0
+0	%temp_dst	-1	-1	0
+0	%grid_cols	-1	-1	0
+0	%grid_rows	-1	-1	0
+0	%border_cols	-1	-1	0
+0	%border_rows	-1	-1	0
+0	%Cap	-1	-1	0
+0	%Rx	-1	-1	0
+0	%Ry	-1	-1	0
+0	%Rz	-1	-1	0
+0	%step	-1	-1	0
+1	@hotspot.temp_on_cuda	-1	-1	0
+1	@hotspot.power_on_cuda	-1	-1	0
+1	@hotspot.temp_t	-1	-1	0
+2	%call	entry	0	1
+2	%call1	entry	1	1
+2	%call2	entry	2	1
+2	%call3	entry	3	1
+2	%div	entry	4	%Cap %step
+2	%div4	entry	5	%Rx
+2	%div5	entry	6	%Ry
+2	%div6	entry	7	%Rz
+2	%mul	entry	8	%iteration
+2	%sub	entry	9	%mul
+2	%mul9	entry	10	%call1 %sub
+2	%sub10	entry	11	%border_rows %mul9
+2	%mul11	entry	12	%call %sub
+2	%sub12	entry	13	%border_cols %mul11
+2	%sub13	entry	14	%sub10
+2	%sub15	entry	15	%sub12
+2	%add16	entry	16	%call3 %sub10
+2	%add17	entry	17	%call2 %sub12
+2	%mul18	entry	18	%add16 %grid_cols
+2	%add19	entry	19	%add17 %mul18
+2	%cmp	entry	20	%add16
+2	%cmp21	land.lhs.true	22	%add16 %grid_rows
+2	%cmp23	land.lhs.true	23	%add17
+2	%or.cond	land.lhs.true	24	%cmp21 %cmp23
+2	%cmp26	land.lhs.true	25	%add17 %grid_cols
+2	%or.cond267	land.lhs.true	26	%cmp26 %or.cond
+2	%arrayidx	if.then	28	%add19 %temp_src
+2	%0	if.then	29	%arrayidx
+2	%1	if.then	30	%0
+2	%arrayidx28	if.then	31	%call2 %call3
+2	%2	if.then	32	%arrayidx28
+2	%arrayidx29	if.then	34	%add19 %power
+2	%3	if.then	35	%arrayidx29
+2	%4	if.then	36	%3
+2	%arrayidx31	if.then	37	%call2 %call3
+2	%5	if.then	38	%arrayidx31
+2	%cmp32	if.end	42	%sub10
+2	%sub33	if.end	43	%sub10
+2	%cond	if.end	44	%cmp32 %sub33
+2	%cmp35	if.end	45	%grid_rows %sub13
+2	%sub13.neg	if.end	46	%sub10
+2	%sub37266	if.end	47	%grid_rows
+2	%sub39	if.end	48	%sub13.neg %sub37266
+2	%cond42	if.end	49	%cmp35 %sub39
+2	%cmp43	if.end	50	%sub12
+2	%sub45	if.end	51	%sub12
+2	%cond48	if.end	52	%cmp43 %sub45
+2	%cmp50	if.end	53	%grid_cols %sub15
+2	%sub15.neg	if.end	54	%sub12
+2	%sub52265	if.end	55	%grid_cols
+2	%sub54	if.end	56	%sub15.neg %sub52265
+2	%cond57	if.end	57	%cmp50 %sub54
+2	%sub58	if.end	58	%call3
+2	%add59	if.end	59	%call3
+2	%sub60	if.end	60	%call2
+2	%add61	if.end	61	%call2
+2	%cmp82279	if.end	62	%iteration
+2	%cmp77	for.body.lr.ph	64	%add61 %cond57
+2	%cond81	for.body.lr.ph	65	%add61 %cmp77 %cond57
+2	%cmp72	for.body.lr.ph	66	%cond48 %sub60
+2	%cond76	for.body.lr.ph	67	%cmp72 %cond48 %sub60
+2	%cmp67	for.body.lr.ph	68	%add59 %cond42
+2	%cond71	for.body.lr.ph	69	%add59 %cmp67 %cond42
+2	%cmp62	for.body.lr.ph	70	%cond %sub58
+2	%cond66	for.body.lr.ph	71	%cmp62 %cond %sub58
+2	%cmp97	for.body.lr.ph	72	%call2 %cond48
+2	%cmp99	for.body.lr.ph	73	%call2 %cond57
+2	%cmp103	for.body.lr.ph	74	%call3 %cond42
+2	%arrayidx106	for.body.lr.ph	75	%call2 %call3
+2	%arrayidx108	for.body.lr.ph	76	%call2 %call3
+2	%arrayidx110	for.body.lr.ph	77	%call2 %cond71
+2	%arrayidx112	for.body.lr.ph	78	%call2 %cond66
+2	%arrayidx119	for.body.lr.ph	79	%call3 %cond81
+2	%arrayidx121	for.body.lr.ph	80	%call3 %cond76
+2	%arrayidx133	for.body.lr.ph	81	%call2 %call3
+2	%sub135	for.body.lr.ph	82	%iteration
+2	%6	for.body.lr.ph	83	%arrayidx133
+2	%7	for.body.lr.ph	84	%arrayidx106
+2	%i.0280.us	for.body.us	87	%add83.us
+2	%add83.us	for.body.us	88	%i.0280.us
+2	%cmp136.us	for.body.us	90	%i.0280.us %sub135
+2	%cmp82.us	if.end144.us	93	%add83.us %iteration
+2	%cmp101	for.body.lr.ph.split	95	%call3 %cond
+2	%i.0280.us282	for.body.us281	99	%add83.us283
+2	%add83.us283	for.body.us281	100	%i.0280.us282
+2	%cmp136.us292	for.body.us281	102	%i.0280.us282 %sub135
+2	%cmp82.us297	if.end144.us296	105	%add83.us283 %iteration
+2	%i.0280	for.body	107	%add83
+2	%add83	for.body	108	%i.0280
+2	%cmp84	for.body	109	%call2 %i.0280
+2	%sub86	land.lhs.true85	111	%i.0280
+2	%sub87	land.lhs.true85	112	%sub86
+2	%notlhs	land.lhs.true85	113	%call2 %sub87
+2	%notrhs	land.lhs.true85	114	%call3 %i.0280
+2	%or.cond268.not	land.lhs.true85	115	%notlhs %notrhs
+2	%cmp95	land.lhs.true85	116	%call3 %sub87
+2	%or.cond269	land.lhs.true85	117	%cmp95 %or.cond268.not
+2	%or.cond270	land.lhs.true85	118	%cmp97 %or.cond269
+2	%or.cond271	land.lhs.true85	119	%cmp99 %or.cond270
+2	%8	if.then104	121	%arrayidx106
+2	%9	if.then104	122	%arrayidx108
+2	%10	if.then104	123	%arrayidx110
+2	%11	if.then104	124	%arrayidx112
+2	%add113	if.then104	125	%10 %11
+2	%12	if.then104	126	%8 %add113
+2	%13	if.then104	127	%12 %9 %div5
+2	%14	if.then104	128	%arrayidx119
+2	%15	if.then104	129	%arrayidx121
+2	%add122	if.then104	130	%14 %15
+2	%16	if.then104	131	%8 %add122
+2	%17	if.then104	132	%13 %16 %div4
+2	%sub129	if.then104	133	%8
+2	%18	if.then104	134	%17 %div6 %sub129
+2	%19	if.then104	135	%18 %8 %div
+2	%computed.1	if.end134	138	1
+2	%cmp136	if.end134	140	%i.0280 %sub135
+2	%20	if.then139	144	%6
+2	%cmp82	if.end144	148	%add83 %iteration
+2	%.pre	cleanup.if.then146_crit_edge	151	%call2 %call3
+2	%.pre306	cleanup.if.then146_crit_edge	152	%.pre
+2	%.pre-phi	if.then146	154	%.pre306 %6
+2	%arrayidx149277	if.then146	155	%add19 %temp_dst
+2	%21	if.then146	156	%.pre-phi
+2	%22	if.then146	157	%arrayidx149277

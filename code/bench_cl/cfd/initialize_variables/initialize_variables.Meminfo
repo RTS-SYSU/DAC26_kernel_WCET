@@ -1,0 +1,13 @@
+entry
+for.cond.preheader
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+cleanup

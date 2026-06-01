@@ -1,0 +1,144 @@
+entry
+	2	-1	icmp	i64
+	4	3	load	i64	1	ns
+	5	4	trunc	i32
+	7	6	load	i32	1	ns
+	9	8	load	i32	1	ns
+for.body.lr.ph
+	13	0	icmp	i32
+	16	0	add	i32
+for.body.preheader
+for.body.us.preheader
+for.body.us
+	24	20 21	icmp	i32
+		1
+			4
+land.lhs.true.us
+	27	26	load	i32	1	ns
+	28	20 27	icmp	i32
+		1
+			4
+if.then.us
+	31	30	load	i32	1	ns
+	32	31	sext	i64
+	33	32	icmp	i64
+		1
+			4
+if.then23.us
+	35	15 32	store	i64	1	ns
+		1
+			4
+if.end31.us
+	37	11	load	i64	1	ns
+	38	37	trunc	i32
+	40	39	load	i32	1	ns
+	41	12	load	i32	1	ns
+	42	40 41	icmp	i32
+		1
+			4
+land.lhs.true40.us
+	45	44	load	i32	1	ns
+	46	41 45	icmp	i32
+		1
+			4
+if.then50.us
+	49	48	load	i32	1	ns
+	50	49	sext	i64
+	51	50	icmp	i64
+		1
+			4
+if.then59.us
+	53	14 50	store	i64	1	ns
+		1
+			4
+if.end68.us
+	55	-1	call	barrier	i32
+	56	15	load	i64	1	ns
+	57	3 56	store	i64	1	ns
+	58	14	load	i64	1	ns
+	59	11 58	store	i64	1	ns
+	60	-1	call	barrier	i32
+	61	23	add	i32
+	62	61	sext	i64
+	63	62	icmp	i64
+	64	3	load	i64	1	ns
+	65	64	trunc	i32
+	67	66	load	i32	1	ns
+	68	8	load	i32	1	ns
+		1
+			4
+for.body
+	74	70 71	icmp	i32
+		1
+			4
+land.lhs.true
+	77	76	load	i32	1	ns
+	78	70 77	icmp	i32
+		1
+			4
+if.then
+	81	80	load	i32	1	ns
+	82	81	sext	i64
+	83	82	icmp	i64
+		1
+			4
+if.then23
+	85	15 82	store	i64	1	ns
+		1
+			4
+if.end31
+	87	11	load	i64	1	ns
+	88	87	trunc	i32
+	90	89	load	i32	1	ns
+	91	12	load	i32	1	ns
+	92	90 91	icmp	i32
+		1
+			4
+land.lhs.true40
+	95	94	load	i32	1	ns
+	96	91 95	icmp	i32
+		1
+			4
+if.then50
+	99	98	load	i32	1	ns
+	100	99	sext	i64
+	101	100	icmp	i64
+		1
+			4
+if.then59
+	103	14 100	store	i64	1	ns
+		1
+			4
+if.end68
+	105	-1	call	barrier	i32
+	106	-1	call	barrier	i32
+	107	73	add	i32
+	108	107	sext	i64
+	109	108	icmp	i64
+	110	3	load	i64	1	ns
+	111	110	trunc	i32
+	113	112	load	i32	1	ns
+	114	8	load	i32	1	ns
+		1
+			4
+for.end.loopexit
+for.end.loopexit204
+for.end
+	121	119 120	icmp	i32
+if.then85
+	125	124	load	i32	1	ns
+	126	123 125	store	i32	1	ns
+if.end92
+	128	-1	call	barrier	i32
+	130	129	load	i64	1	ns
+	131	130	trunc	i32
+	133	132	load	i32	1	ns
+	135	134	load	i32	1	ns
+	136	133 135	icmp	i32
+if.then101
+	139	138	load	i32	1	ns
+	141	140	load	i32	1	ns
+	142	139	add	i32
+	143	141 142	sub	i32
+	145	143 144	store	i32	1	ns
+if.end110

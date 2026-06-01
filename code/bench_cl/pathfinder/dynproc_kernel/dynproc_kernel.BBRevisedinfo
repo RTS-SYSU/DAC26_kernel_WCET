@@ -1,0 +1,158 @@
+entry
+	3	-1	shl	i32
+	4	3	mul	i32
+	5	0 4	sub	i32
+	6	1 5	mul	i32
+	7	6	sub	i32
+	8	0 7	add	i32
+	9	2 7	add	i32
+	10	7	icmp	i32
+	11	7	sub	i32
+	12	10 11	select	i32
+	13	8	icmp	i32
+	14	0	add	i32
+	15	8	sub	i32
+	16	13 15	select	i32
+	17	14 16	add	i32
+	18	2	add	i32
+	19	2	add	i32
+	20	12 18	icmp	i32
+	21	12 18 20	select	i32
+	22	17 19	icmp	i32
+	23	17 19 22	select	i32
+	24	9	icmp	i32
+	25	9	icmp	i32
+	26	24 25	and	i1
+if.then
+	30	29	load	i32	1	ns
+	31	28 30	store	i32	3	ns
+if.end
+	33	-1	call	barrier	i32
+	34	-1	icmp	i32
+for.body.lr.ph
+	36	0	add	i32
+	37	2 17	icmp	i32
+	38	2 12	icmp	i32
+	39	37 38	or	i1
+	45	-1	add	i32
+for.body.us.preheader
+for.body.us
+	49	48	add	i32
+	50	-1	call	barrier	i32
+	51	45 48	icmp	i32
+		1
+			2
+if.end82.us
+	53	-1	call	barrier	i32
+	54	49	icmp	i32
+		1
+			2
+for.body.lr.ph.split
+	56	2	icmp	i32
+for.body.preheader
+for.body.us173.preheader
+for.body.us173
+	61	60	add	i32
+	62	60	icmp	i32
+	63	36 60	sub	i32
+	64	63	icmp	i32
+	65	62 64	or	i1
+		1
+			2
+if.then46.us178
+	67	40	load	i32	3	ns
+	68	41	load	i32	3	ns
+	69	42	load	i32	3	ns
+	70	67 68	icmp	i32
+	71	67 68 70	select	i32
+	72	69 71	icmp	i32
+	73	69 71 72	select	i32
+	74	60	add	i32
+	75	74	mul	i32
+	76	9 75	add	i32
+	78	77	load	i32	1	ns
+	79	73 78	add	i32
+	80	43 79	store	i32	3	ns
+	81	60	icmp	i32
+		1
+			2
+if.then69.us190
+	83	44	load	i32	1	ns
+	85	84	store	i32	1	ns
+		1
+			2
+if.end73.us192
+	88	-1	call	barrier	i32
+	89	45 60	icmp	i32
+	90	87	icmp	i8
+		1
+			2
+if.end77.us196
+		1
+			2
+if.then79.us197
+	93	43	load	i32	3	ns
+	94	41 93	store	i32	3	ns
+		1
+			2
+if.end82.us198
+	96	-1	call	barrier	i32
+	97	61	icmp	i32
+		1
+			2
+for.body
+	100	99	add	i32
+	101	2 99	icmp	i32
+	102	36 99	sub	i32
+	103	2 102	icmp	i32
+	104	101 103	or	i1
+		1
+			2
+if.then46
+	106	40	load	i32	3	ns
+	107	41	load	i32	3	ns
+	108	42	load	i32	3	ns
+	109	106 107	icmp	i32
+	110	106 107 109	select	i32
+	111	108 110	icmp	i32
+	112	108 110 111	select	i32
+	113	99	add	i32
+	114	113	mul	i32
+	115	9 114	add	i32
+	117	116	load	i32	1	ns
+	118	112 117	add	i32
+	119	43 118	store	i32	3	ns
+		1
+			2
+if.end73
+	122	-1	call	barrier	i32
+	123	45 99	icmp	i32
+	124	121	icmp	i8
+		1
+			2
+if.then76.loopexit
+if.then76.loopexit230
+if.then76
+if.end77
+		1
+			2
+if.then79
+	131	43	load	i32	3	ns
+	132	41 131	store	i32	3	ns
+		1
+			2
+if.end82
+	134	-1	call	barrier	i32
+	135	100	icmp	i32
+		1
+			2
+cleanup.loopexit
+cleanup.loopexit231
+cleanup
+	140	139	icmp	i8
+cleanup.if.then84_crit_edge
+if.then84
+	146	144	load	i32	3	ns
+	147	145 146	store	i32	1	ns
+if.end87.loopexit
+if.end87

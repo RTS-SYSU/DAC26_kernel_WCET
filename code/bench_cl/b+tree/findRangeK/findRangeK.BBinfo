@@ -1,0 +1,146 @@
+entry
+	0	-1	call	get_local_id(i32)
+	1	-1	call	get_group_id(i32)
+	2	-1	icmp	i64
+	4	3	load	i64	1
+	5	4	trunc	i32
+	7	6	load	i32	1
+	9	8	load	i32	1
+for.body.lr.ph
+	13	0	icmp	i32
+	16	0	add	i32
+for.body.preheader
+for.body.us.preheader
+for.body.us
+	24	20 21	icmp	i32
+		1
+			Unknown_for.body.us
+land.lhs.true.us
+	27	26	load	i32	1
+	28	20 27	icmp	i32
+		1
+			Unknown_for.body.us
+if.then.us
+	31	30	load	i32	1
+	32	31	sext	i64
+	33	32	icmp	i64
+		1
+			Unknown_for.body.us
+if.then23.us
+	35	15 32	store	i64	1
+		1
+			Unknown_for.body.us
+if.end31.us
+	37	11	load	i64	1
+	38	37	trunc	i32
+	40	39	load	i32	1
+	41	12	load	i32	1
+	42	40 41	icmp	i32
+		1
+			Unknown_for.body.us
+land.lhs.true40.us
+	45	44	load	i32	1
+	46	41 45	icmp	i32
+		1
+			Unknown_for.body.us
+if.then50.us
+	49	48	load	i32	1
+	50	49	sext	i64
+	51	50	icmp	i64
+		1
+			Unknown_for.body.us
+if.then59.us
+	53	14 50	store	i64	1
+		1
+			Unknown_for.body.us
+if.end68.us
+	55	-1	call	barrier(i32)
+	56	15	load	i64	1
+	57	3 56	store	i64	1
+	58	14	load	i64	1
+	59	11 58	store	i64	1
+	60	-1	call	barrier(i32)
+	61	23	add	i32
+	62	61	sext	i64
+	63	62	icmp	i64
+	64	3	load	i64	1
+	65	64	trunc	i32
+	67	66	load	i32	1
+	68	8	load	i32	1
+		1
+			Unknown_for.body.us
+for.body
+	74	70 71	icmp	i32
+		1
+			Unknown_for.body
+land.lhs.true
+	77	76	load	i32	1
+	78	70 77	icmp	i32
+		1
+			Unknown_for.body
+if.then
+	81	80	load	i32	1
+	82	81	sext	i64
+	83	82	icmp	i64
+		1
+			Unknown_for.body
+if.then23
+	85	15 82	store	i64	1
+		1
+			Unknown_for.body
+if.end31
+	87	11	load	i64	1
+	88	87	trunc	i32
+	90	89	load	i32	1
+	91	12	load	i32	1
+	92	90 91	icmp	i32
+		1
+			Unknown_for.body
+land.lhs.true40
+	95	94	load	i32	1
+	96	91 95	icmp	i32
+		1
+			Unknown_for.body
+if.then50
+	99	98	load	i32	1
+	100	99	sext	i64
+	101	100	icmp	i64
+		1
+			Unknown_for.body
+if.then59
+	103	14 100	store	i64	1
+		1
+			Unknown_for.body
+if.end68
+	105	-1	call	barrier(i32)
+	106	-1	call	barrier(i32)
+	107	73	add	i32
+	108	107	sext	i64
+	109	108	icmp	i64
+	110	3	load	i64	1
+	111	110	trunc	i32
+	113	112	load	i32	1
+	114	8	load	i32	1
+		1
+			Unknown_for.body
+for.end.loopexit
+for.end.loopexit204
+for.end
+	121	119 120	icmp	i32
+if.then85
+	125	124	load	i32	1
+	126	123 125	store	i32	1
+if.end92
+	128	-1	call	barrier(i32)
+	130	129	load	i64	1
+	131	130	trunc	i32
+	133	132	load	i32	1
+	135	134	load	i32	1
+	136	133 135	icmp	i32
+if.then101
+	139	138	load	i32	1
+	141	140	load	i32	1
+	142	139	add	i32
+	143	141 142	sub	i32
+	145	143 144	store	i32	1
+if.end110

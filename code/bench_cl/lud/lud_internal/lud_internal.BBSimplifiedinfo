@@ -1,0 +1,86 @@
+entry
+	4	1	shl	int	vec1
+	5	0	shl	int	vec1
+	6	-1	add	int	vec1
+	7	5 6	add	int	vec1
+	8	3	add	int	vec1
+	9	8	mul	int	vec1
+	10	2 7	add	int	vec1
+	11	9 10	add	int	vec1
+	14	13	load	i32	1	ns
+	15	3	shl	int	vec1
+	16	2 15	add	int	vec1
+	19	14 18	store	i32	3	ns
+	20	4 6	add	int	vec1
+	21	3 20	add	int	vec1
+	22	21	mul	int	vec1
+	23	2	add	int	vec1
+	24	22 23	add	int	vec1
+	27	26	load	i32	1	ns
+	30	27 29	store	i32	3	ns
+	33	32	load	float	3	ns
+	35	34	load	float	3	ns
+	37	15	or	int	vec1
+	39	38	load	float	3	ns
+	40	2	add	int	vec1
+	42	41	load	float	3	ns
+	44	15	or	int	vec1
+	46	45	load	float	3	ns
+	47	2	add	int	vec1
+	49	48	load	float	3	ns
+	51	15	or	int	vec1
+	53	52	load	float	3	ns
+	54	2	add	int	vec1
+	56	55	load	float	3	ns
+	58	15	or	int	vec1
+	60	59	load	float	3	ns
+	61	2	add	int	vec1
+	63	62	load	float	3	ns
+	65	15	or	int	vec1
+	67	66	load	float	3	ns
+	68	2	add	int	vec1
+	70	69	load	float	3	ns
+	72	15	or	int	vec1
+	74	73	load	float	3	ns
+	75	2	add	int	vec1
+	77	76	load	float	3	ns
+	79	15	or	int	vec1
+	81	80	load	float	3	ns
+	82	2	add	int	vec1
+	84	83	load	float	3	ns
+	86	15	or	int	vec1
+	88	87	load	float	3	ns
+	89	2	add	int	vec1
+	91	90	load	float	3	ns
+	93	15	or	int	vec1
+	95	94	load	float	3	ns
+	96	2	add	int	vec1
+	98	97	load	float	3	ns
+	100	15	or	int	vec1
+	102	101	load	float	3	ns
+	103	2	add	int	vec1
+	105	104	load	float	3	ns
+	107	15	or	int	vec1
+	109	108	load	float	3	ns
+	110	2	add	int	vec1
+	112	111	load	float	3	ns
+	114	15	or	int	vec1
+	116	115	load	float	3	ns
+	117	2	add	int	vec1
+	119	118	load	float	3	ns
+	121	15	or	int	vec1
+	123	122	load	float	3	ns
+	124	2	add	int	vec1
+	126	125	load	float	3	ns
+	128	15	or	int	vec1
+	130	129	load	float	3	ns
+	131	2	add	int	vec1
+	133	132	load	float	3	ns
+	135	15	or	int	vec1
+	137	136	load	float	3	ns
+	138	2	add	int	vec1
+	140	139	load	float	3	ns
+	142	10 22	add	int	vec1
+	144	143	load	float	1	ns
+	145	141 144	fsub	float	vec1
+	146	143 145	store	float	1	ns

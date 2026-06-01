@@ -1,0 +1,61 @@
+entry
+	0	-1	cmp	int	vec1
+while.body.lr.ph.preheader
+while.body.lr.ph
+		1
+			2
+while.body
+	7	4 6	sub	int	vec1
+	8	7	div	int	vec1
+	9	4 8	add	int	vec1
+	11	10	load	double	0	ns
+	12	11	cmp	int	vec1
+		2
+			3
+if.then3
+	14	9	cmp	int	vec1
+		2
+			3
+if.else
+	16	9	add	int	vec1
+	18	17	load	double	0	ns
+	19	18	cmp	int	vec1
+		2
+			3
+if.else10
+	21	18	cmp	int	vec1
+		2
+			3
+while.cond15.preheader
+	23	11	cmp	int	vec1
+	24	9	cmp	int	vec1
+	25	23 24	and	int	vec1
+while.cond15.while.cond15_crit_edge.preheader
+while.cond15.while.cond15_crit_edge
+	29	28	add	int	vec1
+	31	30	load	double	0	ns
+	32	31	cmp	int	vec1
+	33	28	cmp	int	vec1
+	34	32 33	and	int	vec1
+		1
+			64
+while.end.loopexit
+while.end
+	38	37	add	int	vec1
+if.end23
+	40	11	cmp	int	vec1
+		2
+			3
+if.then26
+	42	9	add	int	vec1
+	43	4 42	cmp	int	vec1
+		2
+			3
+if.else28
+	45	9	add	int	vec1
+	46	6 45	cmp	int	vec1
+		1
+			2
+return.loopexit
+return.loopexit90
+return

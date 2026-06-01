@@ -1,0 +1,26 @@
+entry
+for.cond.preheader
+for.body.lr.ph
+for.body.lr.ph.new
+for.body
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+if.end.loopexit.unr-lcssa
+for.body.epil
+	load	ns
+	store	ns
+if.end

@@ -1,0 +1,7 @@
+entry
+for.body.preheader
+for.body
+	load	ns
+for.inc
+for.end.loopexit
+for.end

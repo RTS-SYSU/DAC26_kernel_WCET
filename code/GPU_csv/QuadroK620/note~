@@ -1,0 +1,5 @@
+result_bpnn_adjust_weights_ocl.csv	global>=10000 && local>=8				22.1561579812
+result_bpnn_layerforward_ocl.csv	global>=10000						36.5059185587
+result_BFS_1.csv			global>=1000000
+result_BFS_2.csv			global>=65536 && local>=32
+result_findK.csv			global>=10000 && local<=64	erase noise point

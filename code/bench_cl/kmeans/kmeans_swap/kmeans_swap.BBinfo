@@ -1,0 +1,60 @@
+entry
+	0	-1	call	_Z13get_global_idj(i32)
+	1	0	icmp	i32
+for.cond.preheader
+	4	-1	icmp	i32
+for.body.lr.ph
+	6	0	mul	i32
+	8	-1	and	i32
+	9	-1	icmp	i32
+for.body.lr.ph.new
+	11	-1	and	i32
+for.body
+	16	15	load	float	1
+	17	13	mul	i32
+	19	16 18	store	float	1
+	20	13	or	i32
+	22	21	load	float	1
+	23	20	mul	i32
+	25	22 24	store	float	1
+	26	13	or	i32
+	28	27	load	float	1
+	29	26	mul	i32
+	31	28 30	store	float	1
+	32	13	or	i32
+	34	33	load	float	1
+	35	32	mul	i32
+	37	34 36	store	float	1
+	38	13	or	i32
+	40	39	load	float	1
+	41	38	mul	i32
+	43	40 42	store	float	1
+	44	13	or	i32
+	46	45	load	float	1
+	47	44	mul	i32
+	49	46 48	store	float	1
+	50	13	or	i32
+	52	51	load	float	1
+	53	50	mul	i32
+	55	52 54	store	float	1
+	56	13	or	i32
+	58	57	load	float	1
+	59	56	mul	i32
+	61	58 60	store	float	1
+	62	13	add	i32
+	63	14	add	i32
+	64	11 63	icmp	i32
+		1
+			((-8 + (8 * (zext i28 (trunc i32 (%nfeatures /u 8) to i28) to i32))<nuw><nsw>)<nsw> /u 8)
+if.end.loopexit.unr-lcssa
+	67	8	icmp	i32
+for.body.epil
+	72	71	load	float	1
+	73	69	mul	i32
+	75	72 74	store	float	1
+	76	69	add	i32
+	77	70	add	i32
+	78	8 77	icmp	i32
+		1
+			(-1 + (zext i3 (trunc i32 %nfeatures to i3) to i32))<nsw>
+if.end

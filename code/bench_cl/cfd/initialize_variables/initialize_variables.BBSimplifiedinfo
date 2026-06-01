@@ -1,0 +1,17 @@
+entry
+	1	0	cmp	int	vec1
+for.cond.preheader
+	4	-1	load	float	4	ns
+	5	3 4	store	float	1	ns
+	7	6	load	float	4	ns
+	9	7 8	store	float	1	ns
+	11	10	load	float	4	ns
+	12	-1	shl	int	vec1
+	14	11 13	store	float	1	ns
+	16	15	load	float	4	ns
+	17	-1	mul	int	vec1
+	19	16 18	store	float	1	ns
+	21	20	load	float	4	ns
+	22	-1	shl	int	vec1
+	24	21 23	store	float	1	ns
+cleanup

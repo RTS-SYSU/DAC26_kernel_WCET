@@ -1,0 +1,39 @@
+entry
+if.then
+	load	ns
+	store	ns
+if.end
+for.cond.cleanup
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+for.body
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+for.cond.cleanup53
+for.body54
+if.then56
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	store	ns
+if.end85
+for.body93
+if.then95
+	load	ns
+	load	ns
+	load	ns
+	load	ns
+	store	ns
+if.end126
+for.body133.preheader
+for.cond.cleanup132
+for.body133
+	load	ns
+	store	ns
+	load	ns
+	store	ns

@@ -1,0 +1,41 @@
+entry
+	load	ns
+	load	ns
+	load	ns
+for.body.lr.ph
+for.body.preheader
+for.body.us.preheader
+for.body.us
+land.lhs.true.us
+	load	ns
+if.then.us
+	load	ns
+	load	ns
+if.then23.us
+	store	ns
+if.end31.us
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	load	ns
+for.body
+land.lhs.true
+	load	ns
+if.then
+	load	ns
+	load	ns
+if.then23
+	store	ns
+if.end31
+	load	ns
+	load	ns
+	load	ns
+for.end.loopexit
+for.end.loopexit112
+for.end
+if.then46
+	load	ns
+	load	ns
+	store	ns
+if.end55

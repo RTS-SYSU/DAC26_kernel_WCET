@@ -1,0 +1,10 @@
+entry
+	1	0	cmp	int	vec1
+if.then
+	5	4	load	float	1	ns
+	6	5	fsub	float	vec1
+	8	7	load	float	1	ns
+	9	8	fsub	float	vec1
+	10	9	fmul	float	vec1
+	13	3 12	store	float	1	ns
+if.end

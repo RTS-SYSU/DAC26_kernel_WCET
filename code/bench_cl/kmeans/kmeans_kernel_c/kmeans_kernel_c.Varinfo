@@ -1,0 +1,115 @@
+0	%feature	-1	-1	0
+0	%clusters	-1	-1	0
+0	%membership	-1	-1	0
+0	%npoints	-1	-1	0
+0	%nclusters	-1	-1	0
+0	%nfeatures	-1	-1	0
+0	%offset	-1	-1	0
+0	%size	-1	-1	0
+2	%call	entry	0	1
+2	%cmp	entry	1	%call %npoints
+2	%cmp147	for.cond.preheader	3	%nclusters
+2	%invariant.gep	for.cond2.preheader.lr.ph	5	%call %feature
+2	%cmp344	for.cond2.preheader.lr.ph	6	%nfeatures
+2	%xtraiter	for.cond2.preheader.lr.ph	7	%nfeatures
+2	%0	for.cond2.preheader.lr.ph	8	%nfeatures
+2	%unroll_iter	for.cond2.preheader.lr.ph	9	%nfeatures
+2	%lcmp.mod.not	for.cond2.preheader.lr.ph	10	%xtraiter
+2	%i.050	for.cond2.preheader	12	%inc20
+2	%min_dist.049	for.cond2.preheader	13	%min_dist.1
+2	%index.048	for.cond2.preheader	14	%index.1
+2	%mul6	for.body5.lr.ph	16	%i.050 %nfeatures
+2	%1	for.body5.lr.ph	17	%clusters %mul6
+2	%index.0.lcssa	for.cond.cleanup	19	%index.1
+2	%arrayidx22	for.cond.cleanup	20	%call %membership
+2	%.lcssa.ph	for.cond.cleanup4.loopexit.unr-lcssa	23	%28
+2	%l.046.unr	for.cond.cleanup4.loopexit.unr-lcssa	24	%inc.7
+2	%ans.045.unr	for.cond.cleanup4.loopexit.unr-lcssa	25	%28
+2	%l.046.epil	for.body5.epil	27	%inc.epil %l.046.unr
+2	%ans.045.epil	for.body5.epil	28	%4 %ans.045.unr
+2	%epil.iter	for.body5.epil	29	%epil.iter.next
+2	%mul.epil	for.body5.epil	30	%l.046.epil %npoints
+2	%gep.epil	for.body5.epil	31	%invariant.gep %mul.epil
+2	%2	for.body5.epil	32	%gep.epil
+2	%arrayidx8.epil	for.body5.epil	33	%1 %l.046.epil
+2	%3	for.body5.epil	34	%arrayidx8.epil
+2	%sub.epil	for.body5.epil	35	%2 %3
+2	%4	for.body5.epil	36	%ans.045.epil %sub.epil
+2	%inc.epil	for.body5.epil	37	%l.046.epil
+2	%epil.iter.next	for.body5.epil	38	%epil.iter
+2	%epil.iter.cmp.not	for.body5.epil	39	%epil.iter.next %xtraiter
+2	%ans.0.lcssa	for.cond.cleanup4	41	%.lcssa.ph %4
+2	%cmp17	for.cond.cleanup4	42	%ans.0.lcssa %min_dist.049
+2	%index.1	for.cond.cleanup4	43	%cmp17 %i.050 %index.048
+2	%min_dist.1	for.cond.cleanup4	44	%ans.0.lcssa %cmp17 %min_dist.049
+2	%inc20	for.cond.cleanup4	45	%i.050
+2	%exitcond52.not	for.cond.cleanup4	46	%inc20 %nclusters
+2	%l.046	for.body5	48	%inc.7
+2	%ans.045	for.body5	49	%28
+2	%niter	for.body5	50	%niter.next.7
+2	%mul	for.body5	51	%l.046 %npoints
+2	%gep	for.body5	52	%invariant.gep %mul
+2	%5	for.body5	53	%gep
+2	%arrayidx8	for.body5	54	%1 %l.046
+2	%6	for.body5	55	%arrayidx8
+2	%sub	for.body5	56	%5 %6
+2	%7	for.body5	57	%ans.045 %sub
+2	%inc	for.body5	58	%l.046
+2	%mul.1	for.body5	59	%inc %npoints
+2	%gep.1	for.body5	60	%invariant.gep %mul.1
+2	%8	for.body5	61	%gep.1
+2	%arrayidx8.1	for.body5	62	%1 %inc
+2	%9	for.body5	63	%arrayidx8.1
+2	%sub.1	for.body5	64	%8 %9
+2	%10	for.body5	65	%7 %sub.1
+2	%inc.1	for.body5	66	%l.046
+2	%mul.2	for.body5	67	%inc.1 %npoints
+2	%gep.2	for.body5	68	%invariant.gep %mul.2
+2	%11	for.body5	69	%gep.2
+2	%arrayidx8.2	for.body5	70	%1 %inc.1
+2	%12	for.body5	71	%arrayidx8.2
+2	%sub.2	for.body5	72	%11 %12
+2	%13	for.body5	73	%10 %sub.2
+2	%inc.2	for.body5	74	%l.046
+2	%mul.3	for.body5	75	%inc.2 %npoints
+2	%gep.3	for.body5	76	%invariant.gep %mul.3
+2	%14	for.body5	77	%gep.3
+2	%arrayidx8.3	for.body5	78	%1 %inc.2
+2	%15	for.body5	79	%arrayidx8.3
+2	%sub.3	for.body5	80	%14 %15
+2	%16	for.body5	81	%13 %sub.3
+2	%inc.3	for.body5	82	%l.046
+2	%mul.4	for.body5	83	%inc.3 %npoints
+2	%gep.4	for.body5	84	%invariant.gep %mul.4
+2	%17	for.body5	85	%gep.4
+2	%arrayidx8.4	for.body5	86	%1 %inc.3
+2	%18	for.body5	87	%arrayidx8.4
+2	%sub.4	for.body5	88	%17 %18
+2	%19	for.body5	89	%16 %sub.4
+2	%inc.4	for.body5	90	%l.046
+2	%mul.5	for.body5	91	%inc.4 %npoints
+2	%gep.5	for.body5	92	%invariant.gep %mul.5
+2	%20	for.body5	93	%gep.5
+2	%arrayidx8.5	for.body5	94	%1 %inc.4
+2	%21	for.body5	95	%arrayidx8.5
+2	%sub.5	for.body5	96	%20 %21
+2	%22	for.body5	97	%19 %sub.5
+2	%inc.5	for.body5	98	%l.046
+2	%mul.6	for.body5	99	%inc.5 %npoints
+2	%gep.6	for.body5	100	%invariant.gep %mul.6
+2	%23	for.body5	101	%gep.6
+2	%arrayidx8.6	for.body5	102	%1 %inc.5
+2	%24	for.body5	103	%arrayidx8.6
+2	%sub.6	for.body5	104	%23 %24
+2	%25	for.body5	105	%22 %sub.6
+2	%inc.6	for.body5	106	%l.046
+2	%mul.7	for.body5	107	%inc.6 %npoints
+2	%gep.7	for.body5	108	%invariant.gep %mul.7
+2	%26	for.body5	109	%gep.7
+2	%arrayidx8.7	for.body5	110	%1 %inc.6
+2	%27	for.body5	111	%arrayidx8.7
+2	%sub.7	for.body5	112	%26 %27
+2	%28	for.body5	113	%25 %sub.7
+2	%inc.7	for.body5	114	%l.046
+2	%niter.next.7	for.body5	115	%niter
+2	%niter.ncmp.7	for.body5	116	%niter.next.7 %unroll_iter

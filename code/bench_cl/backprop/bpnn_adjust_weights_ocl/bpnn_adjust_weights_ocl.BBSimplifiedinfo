@@ -1,0 +1,36 @@
+entry
+	3	-1	add	int	vec1
+	4	0	shl	int	vec1
+	5	2 4	add	int	vec1
+	6	3 5	mul	int	vec1
+	7	1	add	int	vec1
+	8	3 7	add	int	vec1
+	9	6 8	add	int	vec1
+	11	10	load	float	1	ns
+	12	11	fmul	float	vec1
+	16	15	load	float	1	ns
+	18	17	load	float	1	ns
+	19	18	fmul	float	vec1
+	22	21	load	float	1	ns
+	23	20 22	fadd	float	vec1
+	24	21 23	store	float	1	ns
+	25	10	load	float	1	ns
+	26	25	fmul	float	vec1
+	27	15	load	float	1	ns
+	28	17	load	float	1	ns
+	29	28	fmul	float	vec1
+	31	17 30	store	float	1	ns
+	33	0 2	or	int	vec1
+	34	33	cmp	int	vec1
+if.then
+	36	10	load	float	1	ns
+	38	37	load	float	1	ns
+	39	38	fmul	float	vec1
+	42	41	load	float	1	ns
+	43	40 42	fadd	float	vec1
+	44	41 43	store	float	1	ns
+	45	10	load	float	1	ns
+	46	37	load	float	1	ns
+	47	46	fmul	float	vec1
+	49	37 48	store	float	1	ns
+if.end

@@ -1,0 +1,38 @@
+entry
+if.then
+	load	ns
+	store	ns
+if.end
+	load	ns
+	store	ns
+	load	ns
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+if.then29.1
+	load	ns
+	load	ns
+	store	ns
+if.end41.1
+if.then29.2
+	load	ns
+	load	ns
+	store	ns
+if.end41.2
+if.then29.3
+	load	ns
+	load	ns
+	store	ns
+if.end41.3
+if.then29.4
+	load	ns
+	load	ns
+	store	ns
+if.end41.4
+	load	ns
+	store	ns
+if.then48
+	load	ns
+	store	ns
+if.end55

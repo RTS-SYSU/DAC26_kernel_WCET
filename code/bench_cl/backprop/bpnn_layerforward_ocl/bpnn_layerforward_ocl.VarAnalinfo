@@ -1,0 +1,76 @@
+0	%input_cuda	-1	-1	0	%input_cuda	0	0
+0	%output_hidden_cuda	-1	-1	0	%output_hidden_cuda	0	0
+0	%input_hidden_cuda	-1	-1	0	%input_hidden_cuda	0	0
+0	%hidden_partial_sum	-1	-1	0	%hidden_partial_sum	0	0
+0	%input_node	-1	-1	0	%input_node	0	0
+0	%weight_matrix	-1	-1	0	%weight_matrix	0	0
+0	%in	-1	-1	0	%in	0	0
+0	%hid	-1	-1	0	%hid	0	0
+2	%call	entry	0	1	%call	1	1
+2	%call1	entry	1	1	%call1	1	1
+2	%call2	entry	2	1	%call2	1	1
+2	%add	entry	3	%hid	%hid	0	0
+2	%mul	entry	4	%add	%hid	0	0
+2	%mul3	entry	5	%call %mul	%call %hid	0 1	0
+2	%mul5	entry	6	%add %call2	%call2 %hid	0 1	0
+2	%cmp	entry	7	%call1	%call1	1	1
+2	%arrayidx14	if.then	9	%call2 %input_node	%call2 %input_node	0 1	0
+2	%mul11	if.then	10	%call	%call	1	1
+2	%0	if.then	11	%input_cuda %mul11	%call %input_cuda	0 1	0
+2	%1	if.then	12	%0 %call2	%call %call2 %input_cuda	0 1	0
+2	%arrayidx	if.then	13	%1	%call %call2 %input_cuda	0 1	0
+2	%2	if.then	14	%arrayidx	%call %call2 %input_cuda	0 1	0
+2	%3	if.end	18	%input_hidden_cuda %mul3	%call %hid %input_hidden_cuda	0 1	0
+2	%4	if.end	19	%3 %mul5	%call %call2 %hid %input_hidden_cuda	0 1	0
+2	%5	if.end	20	%4 %call1	%call %call1 %call2 %hid %input_hidden_cuda	0 1	0
+2	%6	if.end	21	%5	%call %call1 %call2 %hid %input_hidden_cuda	0 1	0
+2	%arrayidx15	if.end	22	%6 %add	%call %call1 %call2 %hid %input_hidden_cuda	0 1	0
+2	%7	if.end	23	%arrayidx15	%call %call1 %call2 %hid %input_hidden_cuda	0 1	0
+2	%mul16	if.end	24	%call2	%call2	1	1
+2	%8	if.end	25	%mul16 %weight_matrix	%call2 %weight_matrix	0 1	0
+2	%arrayidx18	if.end	26	%8 %call1	%call1 %call2 %weight_matrix	0 1	0
+2	%9	if.end	29	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%arrayidx22	if.end	30	%call2 %input_node	%call2 %input_node	0 1	0
+2	%10	if.end	31	%arrayidx22	%call2 %input_node	0 1	0
+2	%mul23	if.end	32	%10 %9	%call1 %call2 %input_node %weight_matrix	0 1	0
+2	%invariant.gep	if.end	35	%call1 %weight_matrix	%call1 %weight_matrix	0 1	0
+2	%11	if.end	36	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%add37	if.end	37	%11	%call1 %call2 %weight_matrix	0 1	0
+2	%12	if.end	40	%call2	%call2	1	1
+2	%cmp28.1	if.end	41	%12	%call2	1	1
+2	%add33.1	if.then29.1	43	%call2	%call2	1	1
+2	%mul34.1	if.then29.1	44	%add33.1	%call2	1	1
+2	%gep.1	if.then29.1	45	%invariant.gep %mul34.1	%call1 %call2 %weight_matrix	0 1	0
+2	%13	if.then29.1	46	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%14	if.then29.1	47	%gep.1	%call1 %call2 %weight_matrix	0 1	0
+2	%add37.1	if.then29.1	48	%13 %14	%call1 %call2 %weight_matrix	0 1	0
+2	%15	if.end41.1	52	%call2	%call2	1	1
+2	%cmp28.2	if.end41.1	53	%15	%call2	1	1
+2	%add33.2	if.then29.2	55	%call2	%call2	1	1
+2	%mul34.2	if.then29.2	56	%add33.2	%call2	1	1
+2	%gep.2	if.then29.2	57	%invariant.gep %mul34.2	%call1 %call2 %weight_matrix	0 1	0
+2	%16	if.then29.2	58	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%17	if.then29.2	59	%gep.2	%call1 %call2 %weight_matrix	0 1	0
+2	%add37.2	if.then29.2	60	%16 %17	%call1 %call2 %weight_matrix	0 1	0
+2	%18	if.end41.2	64	%call2	%call2	1	1
+2	%cmp28.3	if.end41.2	65	%18	%call2	1	1
+2	%add33.3	if.then29.3	67	%call2	%call2	1	1
+2	%mul34.3	if.then29.3	68	%add33.3	%call2	1	1
+2	%gep.3	if.then29.3	69	%invariant.gep %mul34.3	%call1 %call2 %weight_matrix	0 1	0
+2	%19	if.then29.3	70	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%20	if.then29.3	71	%gep.3	%call1 %call2 %weight_matrix	0 1	0
+2	%add37.3	if.then29.3	72	%19 %20	%call1 %call2 %weight_matrix	0 1	0
+2	%21	if.end41.3	76	%call2	%call2	1	1
+2	%cmp28.4	if.end41.3	77	%21	%call2	1	1
+2	%add33.4	if.then29.4	79	%call2	%call2	1	1
+2	%mul34.4	if.then29.4	80	%add33.4	%call2	1	1
+2	%gep.4	if.then29.4	81	%invariant.gep %mul34.4	%call1 %call2 %weight_matrix	0 1	0
+2	%22	if.then29.4	82	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%23	if.then29.4	83	%gep.4	%call1 %call2 %weight_matrix	0 1	0
+2	%add37.4	if.then29.4	84	%22 %23	%call1 %call2 %weight_matrix	0 1	0
+2	%24	if.end41.4	88	%arrayidx18	%call1 %call2 %weight_matrix	0 1	0
+2	%mul52	if.then48	92	%call %hid	%call %hid	0 1	0
+2	%25	if.then48	93	%hidden_partial_sum %mul52	%call %hid %hidden_partial_sum	0 1	0
+2	%arrayidx54	if.then48	94	%25 %call2	%call %call2 %hid %hidden_partial_sum	0 1	0
+2	%arrayidx51	if.then48	95	%call2 %weight_matrix	%call2 %weight_matrix	0 1	0
+2	%26	if.then48	96	%arrayidx51	%call2 %weight_matrix	0 1	0

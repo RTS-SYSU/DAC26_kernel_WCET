@@ -1,0 +1,61 @@
+entry
+	0	-1	icmp	i32
+while.body.lr.ph.preheader
+while.body.lr.ph
+		1
+			Unknown_while.body.lr.ph
+while.body
+	7	4 6	sub	i32
+	8	7	sdiv	i32
+	9	4 8	add	i32
+	11	10	load	double	0
+	12	11	fcmp	i1
+		2
+			Unknown_while.body
+if.then3
+	14	9	icmp	i32
+		2
+			Unknown_while.body
+if.else
+	16	9	add	i32
+	18	17	load	double	0
+	19	18	fcmp	i1
+		2
+			Unknown_while.body
+if.else10
+	21	18	fcmp	i1
+		2
+			Unknown_while.body
+while.cond15.preheader
+	23	11	fcmp	i1
+	24	9	icmp	i32
+	25	23 24	and	i1
+while.cond15.while.cond15_crit_edge.preheader
+while.cond15.while.cond15_crit_edge
+	29	28	add	i32
+	31	30	load	double	0
+	32	31	fcmp	i1
+	33	28	icmp	i32
+	34	32 33	and	i1
+		1
+			Unknown_while.cond15.while.cond15_crit_edge
+while.end.loopexit
+while.end
+	38	37	add	i32
+if.end23
+	40	11	fcmp	i1
+		2
+			Unknown_while.body
+if.then26
+	42	9	add	i32
+	43	4 42	icmp	i32
+		2
+			Unknown_while.body
+if.else28
+	45	9	add	i32
+	46	6 45	icmp	i32
+		1
+			Unknown_while.body.lr.ph
+return.loopexit
+return.loopexit90
+return

@@ -1,0 +1,41 @@
+entry
+	3	-1	add	i32
+	4	0	shl	i32
+	5	2 4	add	i32
+	6	3 5	mul	i32
+	7	1	add	i32
+	8	3 7	add	i32
+	9	6 8	add	i32
+	11	10	load	float	1	ns
+	12	11	fmul	float
+	16	15	load	float	1	ns
+	18	17	load	float	1	ns
+	19	18	fmul	float
+	20	12 16 19	call	llvm.fmuladd.f32	float, float, float
+	22	21	load	float	1	ns
+	23	20 22	fadd	float
+	24	21 23	store	float	1	ns
+	25	10	load	float	1	ns
+	26	25	fmul	float
+	27	15	load	float	1	ns
+	28	17	load	float	1	ns
+	29	28	fmul	float
+	30	26 27 29	call	llvm.fmuladd.f32	float, float, float
+	31	17 30	store	float	1	ns
+	32	-1	call	_Z7barrierj	i32
+	33	0 2	or	i32
+	34	33	icmp	i32
+if.then
+	36	10	load	float	1	ns
+	38	37	load	float	1	ns
+	39	38	fmul	float
+	40	36 39	call	llvm.fmuladd.f32	float, float, float
+	42	41	load	float	1	ns
+	43	40 42	fadd	float
+	44	41 43	store	float	1	ns
+	45	10	load	float	1	ns
+	46	37	load	float	1	ns
+	47	46	fmul	float
+	48	45 47	call	llvm.fmuladd.f32	float, float, float
+	49	37 48	store	float	1	ns
+if.end

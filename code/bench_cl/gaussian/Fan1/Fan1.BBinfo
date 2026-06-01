@@ -1,0 +1,15 @@
+entry
+	0	-1	call	get_global_id(i32)
+	1	-1	add	i32
+	2	1	sub	i32
+	3	0 2	icmp	i32
+if.then
+	5	-1	add	i32
+	6	0 5	add	i32
+	7	6	mul	i32
+	10	9	load	float	1
+	11	-1	mul	i32
+	14	13	load	float	1
+	15	10 14	fdiv	float
+	18	15 17	store	float	1
+if.end

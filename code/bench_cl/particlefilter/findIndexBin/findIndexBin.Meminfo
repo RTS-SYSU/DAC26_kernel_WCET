@@ -1,0 +1,21 @@
+entry
+while.body.lr.ph.preheader
+while.body.lr.ph
+while.body
+	load	ns
+if.then3
+if.else
+	load	ns
+if.else10
+while.cond15.preheader
+while.cond15.while.cond15_crit_edge.preheader
+while.cond15.while.cond15_crit_edge
+	load	ns
+while.end.loopexit
+while.end
+if.end23
+if.then26
+if.else28
+return.loopexit
+return.loopexit90
+return

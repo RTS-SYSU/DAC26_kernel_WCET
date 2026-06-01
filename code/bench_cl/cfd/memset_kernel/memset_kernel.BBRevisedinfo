@@ -1,0 +1,6 @@
+entry
+	1	0	icmp	i32
+if.end
+	4	-1	trunc	i8
+	5	3 4	store	i8	1	ns
+cleanup

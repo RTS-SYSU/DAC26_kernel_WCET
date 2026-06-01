@@ -1,0 +1,32 @@
+entry
+	0	-1	call	_Z13get_global_idj(i32)
+	1	0	icmp	i32
+if.end
+	4	3	load	float	1
+	6	5	load	float	1
+	7	-1	shl	i32
+	9	8	load	float	1
+	10	-1	mul	i32
+	12	11	load	float	1
+	13	-1	shl	i32
+	15	14	load	float	1
+	16	4 6	fdiv	float
+	17	4 9	fdiv	float
+	18	4 12	fdiv	float
+	19	17	fmul	float
+	20	16 19	call	llvm.fmuladd.f32(float, float, float)
+	21	18 20	call	llvm.fmuladd.f32(float, float, float)
+	22	4	fmul	float
+	23	15 21 22	call	llvm.fmuladd.f32(float, float, float)
+	24	23	fmul	float
+	25	24	fmul	float
+	26	4 25	fdiv	float
+	27	26	call	_Z4sqrtf(float)
+	29	28	load	float	1
+	30	29	call	_Z4sqrtf(float)
+	31	21	call	_Z4sqrtf(float)
+	32	27 31	fadd	float
+	33	30 32	fmul	float
+	34	33	fdiv	float
+	36	34 35	store	float	1
+cleanup

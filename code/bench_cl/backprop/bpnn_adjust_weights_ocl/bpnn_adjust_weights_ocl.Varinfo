@@ -1,0 +1,50 @@
+0	%delta	-1	-1	0
+0	%hid	-1	-1	0
+0	%ly	-1	-1	0
+0	%in	-1	-1	0
+0	%w	-1	-1	0
+0	%oldw	-1	-1	0
+2	%call	entry	0	1
+2	%call1	entry	1	1
+2	%call2	entry	2	1
+2	%add	entry	3	%hid
+2	%mul3	entry	4	%call
+2	%reass.add	entry	5	%call2 %mul3
+2	%reass.mul	entry	6	%add %reass.add
+2	%add7	entry	7	%call1
+2	%add8	entry	8	%add %add7
+2	%add10	entry	9	%add8 %reass.mul
+2	%arrayidx	entry	10	%add7 %delta
+2	%0	entry	11	%arrayidx
+2	%mul15	entry	12	%0
+2	%1	entry	13	%ly %mul3
+2	%2	entry	14	%1 %call2
+2	%arrayidx16	entry	15	%2
+2	%3	entry	16	%arrayidx16
+2	%arrayidx18	entry	17	%add10 %oldw
+2	%4	entry	18	%arrayidx18
+2	%mul19	entry	19	%4
+2	%5	entry	20	%3 %mul15 %mul19
+2	%arrayidx20	entry	21	%add10 %w
+2	%6	entry	22	%arrayidx20
+2	%add21	entry	23	%5 %6
+2	%7	entry	25	%arrayidx
+2	%mul23	entry	26	%7
+2	%8	entry	27	%arrayidx16
+2	%9	entry	28	%arrayidx18
+2	%mul27	entry	29	%9
+2	%10	entry	30	%8 %mul23 %mul27
+2	%11	entry	33	%call %call2
+2	%or.cond	entry	34	%11
+2	%12	if.then	36	%arrayidx
+2	%arrayidx32	if.then	37	%add7 %oldw
+2	%13	if.then	38	%arrayidx32
+2	%mul33	if.then	39	%13
+2	%14	if.then	40	%12 %mul33
+2	%arrayidx34	if.then	41	%add7 %w
+2	%15	if.then	42	%arrayidx34
+2	%add35	if.then	43	%14 %15
+2	%16	if.then	45	%arrayidx
+2	%17	if.then	46	%arrayidx32
+2	%mul39	if.then	47	%17
+2	%18	if.then	48	%16 %mul39

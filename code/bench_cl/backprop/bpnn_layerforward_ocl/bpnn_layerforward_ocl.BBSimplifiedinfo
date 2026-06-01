@@ -1,0 +1,68 @@
+entry
+	3	-1	add	int	vec1
+	4	3	shl	int	vec1
+	5	0 4	mul	int	vec1
+	6	2 3	mul	int	vec1
+	7	1	cmp	int	vec1
+if.then
+	10	0	shl	int	vec1
+	14	13	load	float	1	ns
+	15	9 14	store	float	3	ns
+if.end
+	23	22	load	float	1	ns
+	24	2	shl	int	vec1
+	27	23 26	store	float	3	ns
+	29	26	load	float	3	ns
+	31	30	load	float	3	ns
+	32	29 31	fmul	float	vec1
+	33	26 32	store	float	3	ns
+	36	26	load	float	3	ns
+	37	36	fadd	float	vec1
+	38	26 37	store	float	3	ns
+	40	2	and	int	vec1
+	41	40	cmp	int	vec1
+if.then29.1
+	43	2	shl	int	vec1
+	44	43	or	int	vec1
+	46	26	load	float	3	ns
+	47	45	load	float	3	ns
+	48	46 47	fadd	float	vec1
+	49	26 48	store	float	3	ns
+if.end41.1
+	52	2	and	int	vec1
+	53	52	cmp	int	vec1
+if.then29.2
+	55	2	shl	int	vec1
+	56	55	or	int	vec1
+	58	26	load	float	3	ns
+	59	57	load	float	3	ns
+	60	58 59	fadd	float	vec1
+	61	26 60	store	float	3	ns
+if.end41.2
+	64	2	and	int	vec1
+	65	64	cmp	int	vec1
+if.then29.3
+	67	2	shl	int	vec1
+	68	67	or	int	vec1
+	70	26	load	float	3	ns
+	71	69	load	float	3	ns
+	72	70 71	fadd	float	vec1
+	73	26 72	store	float	3	ns
+if.end41.3
+	76	2	and	int	vec1
+	77	76	cmp	int	vec1
+if.then29.4
+	79	2	shl	int	vec1
+	80	79	or	int	vec1
+	82	26	load	float	3	ns
+	83	81	load	float	3	ns
+	84	82 83	fadd	float	vec1
+	85	26 84	store	float	3	ns
+if.end41.4
+	88	26	load	float	3	ns
+	89	22 88	store	float	1	ns
+if.then48
+	92	0	mul	int	vec1
+	96	95	load	float	3	ns
+	97	94 96	store	float	1	ns
+if.end55

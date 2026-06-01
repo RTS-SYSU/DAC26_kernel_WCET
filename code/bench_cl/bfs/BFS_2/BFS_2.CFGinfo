@@ -1,0 +1,4 @@
+entry	land.lhs.true	if.end
+land.lhs.true	if.end	if.then
+if.then	if.end
+if.end

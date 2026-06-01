@@ -1,0 +1,6 @@
+global	sequential	32768	838860800	182.764
+constant	sequential	63.5	162560000	36.1732
+local	sequential	47.5	121600000	27.6006
+global	cache_step	32768	838860800	412.08
+constant	cache_step	63.5	162560000	155.048
+local	cache_step	47.5	121600000	27.5994

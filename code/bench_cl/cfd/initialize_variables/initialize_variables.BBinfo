@@ -1,0 +1,18 @@
+entry
+	0	-1	call	_Z13get_global_idj(i32)
+	1	0	icmp	i32
+for.cond.preheader
+	4	-1	load	float	4
+	5	3 4	store	float	1
+	7	6	load	float	4
+	9	7 8	store	float	1
+	11	10	load	float	4
+	12	-1	shl	i32
+	14	11 13	store	float	1
+	16	15	load	float	4
+	17	-1	mul	i32
+	19	16 18	store	float	1
+	21	20	load	float	4
+	22	-1	shl	i32
+	24	21 23	store	float	1
+cleanup

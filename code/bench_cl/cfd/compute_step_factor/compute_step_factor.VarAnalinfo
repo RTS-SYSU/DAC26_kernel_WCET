@@ -1,0 +1,39 @@
+0	%variables	-1	-1	0	%variables	0	0
+0	%areas	-1	-1	0	%areas	0	0
+0	%step_factors	-1	-1	0	%step_factors	0	0
+0	%nelr	-1	-1	0	%nelr	0	0
+2	%call	entry	0	1	%call	1	1
+2	%cmp.not	entry	1	%call %nelr	%call %nelr	0 1	0
+2	%arrayidx	if.end	3	%call %variables	%call %variables	0 1	0
+2	%0	if.end	4	%arrayidx	%call %variables	0 1	0
+2	%arrayidx3	if.end	5	%arrayidx %nelr	%call %nelr %variables	0 1	0
+2	%1	if.end	6	%arrayidx3	%call %nelr %variables	0 1	0
+2	%mul4	if.end	7	%nelr	%nelr	0	0
+2	%arrayidx6	if.end	8	%arrayidx %mul4	%call %nelr %variables	0 1	0
+2	%2	if.end	9	%arrayidx6	%call %nelr %variables	0 1	0
+2	%mul7	if.end	10	%nelr	%nelr	0	0
+2	%arrayidx9	if.end	11	%arrayidx %mul7	%call %nelr %variables	0 1	0
+2	%3	if.end	12	%arrayidx9	%call %nelr %variables	0 1	0
+2	%mul10	if.end	13	%nelr	%nelr	0	0
+2	%arrayidx12	if.end	14	%arrayidx %mul10	%call %nelr %variables	0 1	0
+2	%4	if.end	15	%arrayidx12	%call %nelr %variables	0 1	0
+2	%div.i	if.end	16	%0 %1	%call %nelr %variables	0 1	0
+2	%div2.i	if.end	17	%0 %2	%call %nelr %variables	0 1	0
+2	%div4.i	if.end	18	%0 %3	%call %nelr %variables	0 1	0
+2	%mul3.i	if.end	19	%div2.i	%call %nelr %variables	0 1	0
+2	%5	if.end	20	%div.i %mul3.i	%call %nelr %variables	0 1	0
+2	%6	if.end	21	%5 %div4.i	%call %nelr %variables	0 1	0
+2	%neg.i	if.end	22	%0	%call %variables	0 1	0
+2	%7	if.end	23	%4 %6 %neg.i	%call %nelr %variables	0 1	0
+2	%mul2.i	if.end	24	%7	%call %nelr %variables	0 1	0
+2	%mul.i	if.end	25	%mul2.i	%call %nelr %variables	0 1	0
+2	%div.i45	if.end	26	%0 %mul.i	%call %nelr %variables	0 1	0
+2	%call.i	if.end	27	%div.i45	%call %nelr %variables	0 1	0
+2	%arrayidx16	if.end	28	%areas %call	%areas %call	0 1	0
+2	%8	if.end	29	%arrayidx16	%areas %call	0 1	0
+2	%call17	if.end	30	%8	%areas %call	0 1	0
+2	%call18	if.end	31	%6	%call %nelr %variables	0 1	0
+2	%add19	if.end	32	%call.i %call18	%call %nelr %variables	0 1	0
+2	%mul20	if.end	33	%add19 %call17	%areas %call %nelr %variables	0 1	0
+2	%div	if.end	34	%mul20	%areas %call %nelr %variables	0 1	0
+2	%arrayidx21	if.end	35	%call %step_factors	%call %step_factors	0 1	0

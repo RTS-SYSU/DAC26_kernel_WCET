@@ -1,0 +1,96 @@
+entry
+	0	-1	call	_Z13get_global_idj(i32)
+	1	0	icmp	i32
+for.cond.preheader
+	3	-1	icmp	i32
+for.cond2.preheader.lr.ph
+	6	-1	icmp	i32
+	7	-1	and	i32
+	8	-1	icmp	i32
+	9	-1	and	i32
+	10	7	icmp	i32
+for.cond2.preheader
+		1
+			(-1 + %nclusters)
+for.body5.lr.ph
+	16	12	mul	i32
+		1
+			(-1 + %nclusters)
+for.cond.cleanup
+	21	19 20	store	i32	1
+for.cond.cleanup4.loopexit.unr-lcssa
+		1
+			(-1 + %nclusters)
+for.body5.epil
+	30	27	mul	i32
+	32	31	load	float	1
+	34	33	load	float	1
+	35	32 34	fsub	float
+	36	28 35	call	llvm.fmuladd.f32(float, float, float)
+	37	27	add	i32
+	38	29	add	i32
+	39	7 38	icmp	i32
+		2
+			(-1 + (zext i3 (trunc i32 %nfeatures to i3) to i32))<nsw>
+for.cond.cleanup4
+	42	13 41	fcmp	i1
+	43	12 14 42	select	i32
+	44	13 41 42	select	float
+	45	12	add	i32
+	46	45	icmp	i32
+		1
+			(-1 + %nclusters)
+for.body5
+	51	48	mul	i32
+	53	52	load	float	1
+	55	54	load	float	1
+	56	53 55	fsub	float
+	57	49 56	call	llvm.fmuladd.f32(float, float, float)
+	58	48	or	i32
+	59	58	mul	i32
+	61	60	load	float	1
+	63	62	load	float	1
+	64	61 63	fsub	float
+	65	57 64	call	llvm.fmuladd.f32(float, float, float)
+	66	48	or	i32
+	67	66	mul	i32
+	69	68	load	float	1
+	71	70	load	float	1
+	72	69 71	fsub	float
+	73	65 72	call	llvm.fmuladd.f32(float, float, float)
+	74	48	or	i32
+	75	74	mul	i32
+	77	76	load	float	1
+	79	78	load	float	1
+	80	77 79	fsub	float
+	81	73 80	call	llvm.fmuladd.f32(float, float, float)
+	82	48	or	i32
+	83	82	mul	i32
+	85	84	load	float	1
+	87	86	load	float	1
+	88	85 87	fsub	float
+	89	81 88	call	llvm.fmuladd.f32(float, float, float)
+	90	48	or	i32
+	91	90	mul	i32
+	93	92	load	float	1
+	95	94	load	float	1
+	96	93 95	fsub	float
+	97	89 96	call	llvm.fmuladd.f32(float, float, float)
+	98	48	or	i32
+	99	98	mul	i32
+	101	100	load	float	1
+	103	102	load	float	1
+	104	101 103	fsub	float
+	105	97 104	call	llvm.fmuladd.f32(float, float, float)
+	106	48	or	i32
+	107	106	mul	i32
+	109	108	load	float	1
+	111	110	load	float	1
+	112	109 111	fsub	float
+	113	105 112	call	llvm.fmuladd.f32(float, float, float)
+	114	48	add	i32
+	115	50	add	i32
+	116	9 115	icmp	i32
+		2
+			((-8 + (8 * (zext i28 (trunc i32 (%nfeatures /u 8) to i28) to i32))<nuw><nsw>)<nsw> /u 8)
+if.end23

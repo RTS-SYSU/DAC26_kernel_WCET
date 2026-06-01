@@ -1,0 +1,13 @@
+entry
+	0	-1	call	get_global_id(i32)
+	1	0	icmp	i32
+if.then
+	5	4	load	float	1
+	6	5	fsub	float
+	8	7	load	float	1
+	9	8	fsub	float
+	10	9	fmul	float
+	11	6 10	call	llvm.fmuladd.f32(float, float, float)
+	12	11	call	_Z4sqrtf(float)
+	13	3 12	store	float	1
+if.end

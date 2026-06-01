@@ -1,0 +1,39 @@
+0	%m_dev	-1	-1	0	%m_dev	0	0
+0	%a_dev	-1	-1	0	%a_dev	0	0
+0	%b_dev	-1	-1	0	%b_dev	0	0
+0	%size	-1	-1	0	%size	0	0
+0	%t	-1	-1	0	%t	0	0
+2	%call	entry	0	1	%call	1	1
+2	%call1	entry	1	1	%call1	1	1
+2	%call2	entry	2	1	%call2	1	1
+2	%sub	entry	3	%size	%size	0	0
+2	%sub3	entry	4	%sub %t	%size %t	0	0
+2	%cmp	entry	5	%call1 %sub3	%call1 %size %t	0 1	0
+2	%sub4	entry	6	%size %t	%size %t	0	0
+2	%cmp5	entry	7	%call2 %sub4	%call2 %size %t	0 1	0
+2	%or.cond	entry	8	%cmp %cmp5	%call1 %call2 %size %t	0 1	0
+2	%add	if.then	10	%t	%t	0	0
+2	%add6	if.then	11	%add %call1	%call1 %t	0 1	0
+2	%mul	if.then	12	%add6 %size	%call1 %size %t	0 1	0
+2	%add7	if.then	13	%mul %t	%call1 %size %t	0 1	0
+2	%arrayidx	if.then	14	%add7 %m_dev	%call1 %m_dev %size %t	0 1	0
+2	%0	if.then	15	%arrayidx	%call1 %m_dev %size %t	0 1	0
+2	%mul8	if.then	16	%size %t	%size %t	0	0
+2	%add9	if.then	17	%call2 %t	%call2 %t	0 1	0
+2	%add10	if.then	18	%add9 %mul8	%call2 %size %t	0 1	0
+2	%arrayidx11	if.then	19	%a_dev %add10	%a_dev %call2 %size %t	0 1	0
+2	%1	if.then	20	%arrayidx11	%a_dev %call2 %size %t	0 1	0
+2	%add17	if.then	21	%add9 %mul	%call1 %call2 %size %t	0 1	0
+2	%arrayidx18	if.then	22	%a_dev %add17	%a_dev %call1 %call2 %size %t	0 1	0
+2	%2	if.then	23	%arrayidx18	%a_dev %call1 %call2 %size %t	0 1	0
+2	%neg	if.then	24	%0	%call1 %m_dev %size %t	0 1	0
+2	%3	if.then	25	%1 %2 %neg	%a_dev %call1 %call2 %m_dev %size %t	0 1	0
+2	%cmp19	if.then	27	%call2	%call2	1	1
+2	%arrayidx26	if.then20	29	%add17 %m_dev	%call1 %call2 %m_dev %size %t	0 1	0
+2	%4	if.then20	30	%arrayidx26	%call1 %call2 %m_dev %size %t	0 1	0
+2	%arrayidx27	if.then20	31	%b_dev %t	%b_dev %t	0	0
+2	%5	if.then20	32	%arrayidx27	%b_dev %t	0	0
+2	%arrayidx31	if.then20	33	%add6 %b_dev	%b_dev %call1 %t	0 1	0
+2	%6	if.then20	34	%arrayidx31	%b_dev %call1 %t	0 1	0
+2	%neg32	if.then20	35	%4	%call1 %call2 %m_dev %size %t	0 1	0
+2	%7	if.then20	36	%5 %6 %neg32	%b_dev %call1 %call2 %m_dev %size %t	0 1	0

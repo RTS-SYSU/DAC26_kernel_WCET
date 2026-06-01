@@ -1,0 +1,14 @@
+entry
+for.cond.preheader
+for.body.lr.ph
+	load	ns
+for.body
+	load	ns
+for.inc
+for.end.loopexit
+for.end
+	load	ns
+	store	ns
+	load	ns
+	store	ns
+if.end12
